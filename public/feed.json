@@ -1,0 +1,221 @@
+{
+  "atualizado_em": "2026-12-03T18:39:51.195Z",
+  "dias": [
+    {
+      "data": "2026-12-03",
+      "intro": "6 artigos novos (5 do PubMed, 1 só no Europe PMC — um preprint; um dos artigos do PubMed veio pela busca do Europe PMC). Período: 30/11 a 03/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Música contra a ansiedade na retirada de gesso em crianças (ensaio clínico randomizado, n = 105)",
+          "texto": "Num hospital do Irã, 105 crianças de 8 a 12 anos que iam retirar o gesso foram sorteadas para três grupos: ouvir música (distração passiva), jogar videogame num tablet (distração ativa) ou cuidado de rotina. O grupo música teve menos ansiedade que o controle, além de frequência cardíaca e expressão emocional mais baixas que os outros dois grupos (frequência cardíaca cerca de 7 bpm menor que o controle). Para a prática, sugere que uma intervenção musical simples e barata pode funcionar melhor que telas como apoio em procedimentos pediátricos que geram medo.",
+          "artigo_id": "10-34172-jcs-35024"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Como o \"princípio de iso\" atua no cérebro e no corpo (estudo experimental com fMRI e VFC, n = 30)",
+          "texto": "O princípio de iso começa com música que combina com o estado emocional da pessoa e vai mudando aos poucos até o estado desejado. Trinta mulheres após um término amoroso ouviram uma sequência iso (triste → calma → alegre) ou uma sequência controle (alegre → calma → alegre) enquanto passavam por ressonância funcional e registro da variabilidade da frequência cardíaca (VFC). A sequência iso se associou a maior atividade parassimpática e a menor ativação autonômica depois da escuta, além de maior conectividade auditivo-límbica no início e de redes pré-frontais de regulação ao longo da sequência. Os autores propõem um mecanismo em duas etapas (ressonância afetiva e depois regulação \"de cima para baixo\"), o que dá base neurofisiológica para uma técnica muito usada na clínica.",
+          "artigo_id": "10-1038-s41398-026-04438-z"
+        },
+        {
+          "ordem": 3,
+          "titulo": "Música barroca e ansiedade na depressão maior (estudo de métodos mistos, n = 18)",
+          "texto": "Na França, 18 pacientes com depressão maior grave e ansiedade alta responderam a escalas antes e depois de ouvir uma playlist barroca de 31 minutos e foram entrevistados sobre a experiência. A ansiedade-estado (STAI) caiu e a fluidez de consciência aumentou depois da escuta; nas entrevistas apareceram relatos de imaginação e emoção. A amostra é pequena e não há grupo controle, então os achados são exploratórios. Ainda assim, apoiam o uso da escuta musical como complemento no cuidado de pacientes deprimidos com ansiedade.",
+          "artigo_id": "10-1371-journal-pone-0346172"
+        }
+      ],
+      "notas": [
+        "Menção: o ensaio clínico randomizado MUS.E I (revista Heart), sobre musicoterapia individualizada e pressão arterial após cateterismo cardíaco, seria um forte candidato a destaque, mas ainda não tem resumo disponível."
+      ],
+      "artigos": [
+        {
+          "id": "10-1038-s41398-026-04438-z",
+          "data": "2026-12-03",
+          "tema": "Saúde mental",
+          "titulo": "The \"Iso-principle\" gateway: Neural-autonomic coupling during the dynamic transition from affective resonance to top-down regulation in music-induced emotion regulation.",
+          "titulo_pt": "A porta de entrada do \"princípio de iso\": acoplamento neural-autonômico durante a transição dinâmica da ressonância afetiva para a regulação \"de cima para baixo\" na regulação emocional induzida por música.",
+          "autores": "Chien et al.",
+          "revista": "Translational Psychiatry",
+          "ano": "2026",
+          "tipo_estudo": "estudo experimental (fMRI + VFC)",
+          "link": "https://doi.org/10.1038/s41398-026-04438-z",
+          "resumo": "Trinta mulheres após um término amoroso ouviram uma sequência musical iso (triste → calma → alegre) ou uma sequência controle durante fMRI e registro de VFC. A condição iso se associou a maior atividade parassimpática, menor ativação autonômica depois da escuta e maior conectividade auditivo-límbica e pré-frontal. Os autores descrevem um mecanismo em duas etapas para a regulação emocional pela música."
+        },
+        {
+          "id": "10-1371-journal-pone-0346172",
+          "data": "2026-12-03",
+          "tema": "Saúde mental",
+          "titulo": "Baroque music in depressive disorder's anxiety: A phenomenological approach.",
+          "titulo_pt": "Música barroca na ansiedade do transtorno depressivo: uma abordagem fenomenológica.",
+          "autores": "Dias Alves et al.",
+          "revista": "PLoS ONE",
+          "ano": "2026",
+          "tipo_estudo": "estudo de métodos mistos (pré/pós, sem grupo controle)",
+          "link": "https://doi.org/10.1371/journal.pone.0346172",
+          "resumo": "Dezoito pacientes com depressão maior e ansiedade ouviram uma playlist barroca de 31 minutos. A ansiedade-estado caiu e a fluidez de consciência aumentou (p ≤ 0,001); as entrevistas mostraram relatos de imaginação e emoção. Os autores consideram a evidência preliminar e exploratória (NCT04903522)."
+        },
+        {
+          "id": "10-34172-jcs-35024",
+          "data": "2026-12-03",
+          "tema": "Neonatal e pediatria",
+          "titulo": "Active Versus Passive Distraction for Anxiety Reduction During Cast Removal in Children: A Randomized Clinical Trial.",
+          "titulo_pt": "Distração ativa versus passiva para reduzir a ansiedade durante a retirada de gesso em crianças: um ensaio clínico randomizado.",
+          "autores": "Mokhtari et al.",
+          "revista": "Journal of Caring Sciences",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.34172/jcs.35024",
+          "resumo": "Cento e cinco crianças de 8 a 12 anos foram sorteadas para música, videogame em tablet ou cuidado de rotina durante a retirada de gesso. O grupo música teve menos ansiedade que o controle e frequência cardíaca e expressão emocional mais baixas que os demais grupos. Os autores apontam a música como estratégia simples e barata na ortopedia pediátrica."
+        },
+        {
+          "id": "10-1136-heartjnl-2026-328184",
+          "data": "2026-12-03",
+          "tema": "Cardiologia e procedimentos",
+          "titulo": "Effect of tailored music therapy on post-procedural systolic blood pressure during invasive coronary angiography: the MUS.E I randomised clinical trial.",
+          "titulo_pt": "Efeito da musicoterapia individualizada sobre a pressão arterial sistólica após angiografia coronária invasiva: o ensaio clínico randomizado MUS.E I.",
+          "autores": "Chaddad et al.",
+          "revista": "Heart",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1136/heartjnl-2026-328184",
+          "resumo": "O resumo não estava disponível nas fontes consultadas, por isso não é possível relatar os resultados. Pelo título, trata-se de um ensaio randomizado que avaliou musicoterapia individualizada e pressão sistólica após cateterismo cardíaco."
+        },
+        {
+          "id": "10-20944-preprints202612-0059-v1",
+          "data": "2026-12-03",
+          "tema": "Dor e cuidados paliativos",
+          "titulo": "Non-Pharmacological Interventions on Pain, Functional parameters, Sleep quality, Quality of Life, and Mental Health of People with Fibromyalgia: A Systematic Review of Randomized Controlled Trials",
+          "titulo_pt": "Intervenções não farmacológicas sobre dor, parâmetros funcionais, qualidade do sono, qualidade de vida e saúde mental de pessoas com fibromialgia: uma revisão sistemática de ensaios clínicos randomizados.",
+          "autores": "Piedade et al.",
+          "revista": "Preprints.org",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática (preprint, sem revisão por pares)",
+          "link": "https://doi.org/10.20944/preprints202612.0059.v1",
+          "resumo": "A revisão incluiu 16 ensaios clínicos (2015–2025) com exercício, terapias manuais e práticas integrativas, entre elas a musicoterapia. No conjunto, houve redução da dor e do impacto da doença e melhora do sono, da funcionalidade e de sintomas de ansiedade e depressão. O resumo não dá resultados específicos da musicoterapia e diz que os benefícios dependeram mais da regularidade e da adesão do que da técnica escolhida."
+        },
+        {
+          "id": "10-1016-j-explore-2026-103572",
+          "data": "2026-12-03",
+          "tema": "Autismo e desenvolvimento",
+          "titulo": "Mapping the evidence on ayurvedic and integrative interventions in autism spectrum disorder: A scoping review.",
+          "titulo_pt": "Mapeamento das evidências sobre intervenções ayurvédicas e integrativas no transtorno do espectro autista: uma revisão de escopo.",
+          "autores": "Devi et al.",
+          "revista": "Explore (New York)",
+          "ano": "2026",
+          "tipo_estudo": "revisão de escopo",
+          "link": "https://doi.org/10.1016/j.explore.2026.103572",
+          "resumo": "A revisão mapeou 40 publicações sobre intervenções ayurvédicas e integrativas no TEA; a ioga foi a mais estudada. A musicoterapia associada a práticas ayurvédicas aparece com mudanças relatadas, mas com evidência limitada. No geral, os estudos tinham qualidade moderada, amostras pequenas e muitos desenhos sem grupo controle."
+        }
+      ]
+    },
+    {
+      "data": "2026-12-02",
+      "intro": "1 artigo novo (fonte: PubMed; também consultado o Europe PMC, sem itens novos relevantes). Período: 29/11 a 02/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Música durante a cirurgia em doadores vivos de fígado (ensaio clínico randomizado, n = 90)",
+          "texto": "Pesquisadores turcos dividiram 90 doadores vivos de fígado em três grupos (música escolhida pelo paciente, silêncio e controle, 30 em cada) e ofereceram 30 minutos de música a partir da indução anestésica. Na comparação direta entre grupos após a intervenção, não houve diferença significativa nos parâmetros hemodinâmicos. Já as interações grupo × tempo foram significativas para frequência de pulso, pressão sistólica e cortisol, com as maiores reduções no grupo música. Para a prática, o estudo reforça que a música preferida no intraoperatório tende a atenuar respostas de estresse. Os próprios autores, porém, pedem cautela: o resultado não prova benefício clínico definitivo, e o registro do ensaio foi retrospectivo.",
+          "artigo_id": "10-1186-s12906-026-05586-x"
+        }
+      ],
+      "notas": [
+        "Só houve um artigo novo e relevante no período, por isso há apenas um destaque."
+      ],
+      "artigos": [
+        {
+          "id": "10-1186-s12906-026-05586-x",
+          "data": "2026-12-02",
+          "tema": "Cirurgia e cuidados perioperatórios",
+          "titulo": "The effects of music played to liver transplant donors during surgery on some hemodynamic parameters and cortisol levels: a randomized controlled trial.",
+          "titulo_pt": "Efeitos da música tocada para doadores de transplante de fígado durante a cirurgia sobre parâmetros hemodinâmicos e níveis de cortisol: um ensaio clínico randomizado.",
+          "autores": "Sarıtaş H et al.",
+          "revista": "BMC Complementary Medicine and Therapies",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1186/s12906-026-05586-x",
+          "resumo": "Ensaio com 90 doadores vivos de fígado, divididos em grupos de música preferida (30 min no intraoperatório), silêncio e controle. Não houve diferenças significativas entre grupos na comparação direta pós-teste. As interações grupo × tempo foram significativas para pulso, pressão sistólica e cortisol, com as maiores reduções no grupo música. Os autores recomendam interpretar os resultados com cautela."
+        }
+      ]
+    },
+    {
+      "data": "2026-12-01",
+      "intro": "4 artigos novos (período de 28/11 a 01/12/2026): 4 do PubMed; o Europe PMC retornou 3 resultados, sendo 1 duplicado do PubMed e 2 descartados por não tratarem de musicoterapia ou intervenções musicais no resumo.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Intervenções musicais perioperatórias em cirurgia de câncer de mama — revisão sistemática e meta-análise (Hu et al., Frontiers in Oncology)",
+          "texto": "Os autores reuniram 18 ensaios clínicos randomizados, com 1.728 pacientes submetidas a cirurgia de câncer de mama, comparando intervenções musicais perioperatórias com cuidados habituais. A música reduziu significativamente ansiedade, depressão e dor pós-operatórias, além de pressão arterial sistólica e diastólica e frequência cardíaca, com efeitos que variaram conforme o momento da intervenção e o modo de reprodução da música. A heterogeneidade foi alta em alguns desfechos (por exemplo, I² = 91% para ansiedade), o que pede cautela. Para a prática, reforça a música como recurso seguro e de baixo custo no cuidado oncológico cirúrgico e indica que o protocolo (quando e como oferecer) importa.",
+          "artigo_id": "10-3389-fonc-2026-1879096"
+        },
+        {
+          "ordem": 2,
+          "titulo": "MELODY: música durante a criação de fístula arteriovenosa — ensaio clínico randomizado (Balachandran Nair et al., The Journal of Vascular Access)",
+          "texto": "Em 76 adultos operados acordados, sob anestesia local, o grupo que ouviu música instrumental de sua preferência em fones com cancelamento de ruído foi comparado a um grupo exposto ao ruído habitual da sala cirúrgica. No grupo com música, o cortisol sérico caiu (de 438 para 331 nmol/L) e os escores de ansiedade e depressão (HADS) melhoraram, enquanto no grupo controle ambos pioraram; a dor pós-operatória também foi menor (VAS mediana 2 vs. 4). Não houve diferença entre os grupos em pressão arterial média e frequência cardíaca. Trata-se de música receptiva (sem musicoterapeuta), mas o estudo traz marcadores biológicos que sustentam o uso de música preferida do paciente em procedimentos com o paciente acordado.",
+          "artigo_id": "10-1177-11297298261505926"
+        },
+        {
+          "ordem": 3,
+          "titulo": "Estimulação Auditiva Rítmica (RAS) para transtornos funcionais da marcha — série de casos (Hebb et al., Journal of Neurologic Physical Therapy)",
+          "texto": "Dez adultos com transtorno funcional da marcha crônico receberam um programa ambulatorial de RAS, técnica da musicoterapia neurológica, adaptado e conduzido em conjunto por fisioterapeutas e musicoterapeutas neurológicos. O estudo mostrou viabilidade, com boas taxas de retenção e de coleta de dados, e integração bem-sucedida ao atendimento em diferentes centros; também foram coletadas medidas de mobilidade, velocidade de marcha e equilíbrio antes, depois e após 3 meses. É um estudo pequeno, sem grupo controle, mas abre caminho para o trabalho interdisciplinar de musicoterapeutas com transtornos neurológicos funcionais.",
+          "artigo_id": "10-1097-npt-0000000000000587"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-3389-fonc-2026-1879096",
+          "data": "2026-12-01",
+          "tema": "Dor, cirurgia e oncologia",
+          "titulo": "Effects of perioperative music-based interventions on psychological and physiological outcomes in breast cancer surgery patients: a systematic review and meta-analysis",
+          "titulo_pt": "Efeitos de intervenções musicais perioperatórias sobre desfechos psicológicos e fisiológicos em pacientes submetidas a cirurgia de câncer de mama: revisão sistemática e meta-análise",
+          "autores": "Hu et al.",
+          "revista": "Frontiers in Oncology",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática e meta-análise",
+          "link": "https://doi.org/10.3389/fonc.2026.1879096",
+          "resumo": "Meta-análise de 18 ensaios randomizados (1.728 pacientes) mostrou que intervenções musicais no perioperatório reduziram ansiedade, depressão e dor pós-operatórias, além de pressão arterial e frequência cardíaca. Os efeitos variaram conforme o momento da intervenção e o modo de reprodução da música; os autores pedem estudos de maior qualidade para padronizar protocolos."
+        },
+        {
+          "id": "10-1177-11297298261505926",
+          "data": "2026-12-01",
+          "tema": "Dor, cirurgia e oncologia",
+          "titulo": "Music exposure for lowering distress-related anxiety during arteriovenous fistula creation (MELODY)",
+          "titulo_pt": "Exposição à música para reduzir a ansiedade relacionada ao sofrimento durante a criação de fístula arteriovenosa (MELODY)",
+          "autores": "Balachandran Nair et al.",
+          "revista": "The Journal of Vascular Access",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1177/11297298261505926",
+          "resumo": "Ensaio com 76 adultos operados sob anestesia local: ouvir música instrumental preferida durante a cirurgia reduziu o cortisol sérico, os escores de ansiedade e depressão (HADS) e a dor pós-operatória em comparação com o ruído habitual da sala cirúrgica. Pressão arterial média e frequência cardíaca não diferiram entre os grupos."
+        },
+        {
+          "id": "10-1097-npt-0000000000000587",
+          "data": "2026-12-01",
+          "tema": "Neurologia e reabilitação",
+          "titulo": "Rhythmic Auditory Stimulation for Functional Gait Disorders: A Case Series Supporting Feasibility",
+          "titulo_pt": "Estimulação Auditiva Rítmica para transtornos funcionais da marcha: série de casos que apoia a viabilidade",
+          "autores": "Hebb et al.",
+          "revista": "Journal of Neurologic Physical Therapy",
+          "ano": "2026",
+          "tipo_estudo": "série de casos / estudo de viabilidade",
+          "link": "https://doi.org/10.1097/NPT.0000000000000587",
+          "resumo": "Dez adultos com transtorno funcional da marcha crônico receberam RAS adaptada, aplicada por fisioterapeutas e musicoterapeutas neurológicos em ambulatório. A intervenção mostrou-se viável, com alta retenção e boa taxa de coleta de dados; o resumo não apresenta valores dos desfechos clínicos e os autores recomendam mais estudos."
+        },
+        {
+          "id": "10-1093-jmt-thag024",
+          "data": "2026-12-01",
+          "tema": "Teoria, formação e pesquisa em musicoterapia",
+          "titulo": "Introducing the Music Experience Continuum: Applications for Music Therapy Clinical Practice, Education, and Research",
+          "titulo_pt": "Apresentando o Contínuo da Experiência Musical: aplicações para a prática clínica, a formação e a pesquisa em musicoterapia",
+          "autores": "Tang et al.",
+          "revista": "Journal of Music Therapy",
+          "ano": "2026",
+          "tipo_estudo": "artigo teórico",
+          "link": "https://doi.org/10.1093/jmt/thag024",
+          "resumo": "Os autores propõem o Music Experience Continuum (MEC), um modelo que descreve as experiências musicais em três dimensões dinâmicas (ativo–passivo, extemporâneo–estruturado, emergente–preexistente), como alternativa mais flexível aos quatro métodos clássicos (improvisação, recriação, composição e audição). O artigo ilustra o uso clínico com vinhetas e discute implicações para a formação (introduzir o MEC depois que os estudantes dominam os quatro métodos) e para a pesquisa sobre mecanismos de mudança."
+        }
+      ]
+    }
+  ]
+}
