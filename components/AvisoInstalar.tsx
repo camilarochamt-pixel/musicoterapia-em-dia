@@ -1,5 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { useCores } from '@/constants/theme';
@@ -32,6 +32,8 @@ export function AvisoInstalar() {
   const [visivel, setVisivel] = useState(false);
   const [podeInstalar, setPodeInstalar] = useState(false);
   const [ios, setIos] = useState(false);
+  // Só pode aparecer depois de confirmar que a pessoa não fechou a faixa antes.
+  const liberado = useRef(false);
 
   useEffect(() => {
     if (Platform.OS !== 'web' || jaInstalado()) return;
@@ -40,12 +42,13 @@ export function AvisoInstalar() {
     const celular = ehIos || /android|mobile/i.test(ua);
     const atualizar = () => {
       setPodeInstalar(!!eventoInstalar);
-      if (eventoInstalar) setVisivel((v) => v || true);
+      if (liberado.current && eventoInstalar) setVisivel(true);
     };
     ouvintes.add(atualizar);
     AsyncStorage.getItem(CHAVE).then((fechado) => {
       setIos(ehIos);
       if (fechado) return;
+      liberado.current = true;
       setPodeInstalar(!!eventoInstalar);
       if (celular || eventoInstalar) setVisivel(true);
     });
@@ -57,6 +60,7 @@ export function AvisoInstalar() {
   if (!visivel) return null;
 
   const fechar = () => {
+    liberado.current = false;
     setVisivel(false);
     AsyncStorage.setItem(CHAVE, '1').catch(() => {});
   };
