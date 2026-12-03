@@ -8,6 +8,7 @@ A página busca toda manhã as publicações novas no PubMed e no Europe PMC. Os
 
 - `public/feed.json`: os resumos dos últimos dias, que a página lê.
 - `scripts/md-para-json.mjs`: converte os resumos diários em Markdown no `feed.json`.
+- `scripts/publicar-resumos.sh`: roda o conversor e envia o `feed.json` novo para o GitHub (usado pela tarefa agendada todo dia).
 - `app/`: as telas (Expo Router), que funcionam como página na internet (PWA) e, no futuro, como app de iPhone e Android.
 - `.github/workflows/publicar.yml`: publica a página no GitHub Pages a cada mudança na branch `main`.
 

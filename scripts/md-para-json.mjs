@@ -166,12 +166,22 @@ const arquivos = readdirSync(pasta)
 
 const dias = arquivos.map((f) => parseDia(readFileSync(join(pasta, f), 'utf8'), f.slice(0, 10)));
 
-const feed = { atualizado_em: new Date().toISOString(), dias };
-mkdirSync(dirname(saida), { recursive: true });
-writeFileSync(saida, JSON.stringify(feed, null, 2));
+// Só regrava o arquivo se os resumos mudaram (evita publicar à toa).
+let anterior = null;
+try {
+  anterior = JSON.parse(readFileSync(saida, 'utf8'));
+} catch {
+  // ainda não existe
+}
+const mudou = !anterior || JSON.stringify(anterior.dias) !== JSON.stringify(dias);
+if (mudou) {
+  const feed = { atualizado_em: new Date().toISOString(), dias };
+  mkdirSync(dirname(saida), { recursive: true });
+  writeFileSync(saida, JSON.stringify(feed, null, 2) + '\n');
+}
 
 const total = dias.reduce((n, d) => n + d.artigos.length, 0);
-console.log(`${dias.length} dias, ${total} artigos → ${saida}`);
+console.log(`${dias.length} dias, ${total} artigos → ${saida}${mudou ? '' : ' (sem mudanças)'}`);
 for (const d of dias) {
   const ligados = d.destaques.filter((x) => x.artigo_id).length;
   console.log(`  ${d.data}: ${d.artigos.length} artigos, ${d.destaques.length} destaques (${ligados} ligados)`);
