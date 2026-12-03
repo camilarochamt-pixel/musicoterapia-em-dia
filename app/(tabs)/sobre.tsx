@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react';
-import { Linking, StyleSheet, Text } from 'react-native';
+import { Linking, StyleSheet, Text, View } from 'react-native';
 
 import { Botao, Cartao, estilos as ui, Tela, TituloSecao } from '@/components/ui';
-import { AUTORA, INSTAGRAM, NOME_APP } from '@/constants/site';
+import { AUTORA, INSTAGRAM, NOME_APP, PROFISSAO } from '@/constants/site';
 import { useCores } from '@/constants/theme';
 
 function P({ children }: { children: ReactNode }) {
@@ -73,9 +73,24 @@ export default function Sobre() {
         <>
           <TituloSecao>Quem faz</TituloSecao>
           <Cartao>
-            {AUTORA ? <P>{AUTORA}</P> : null}
+            {AUTORA ? (
+              <P>
+                O {NOME_APP} é um projeto de <B>{AUTORA}</B>
+                {PROFISSAO ? `, ${PROFISSAO}` : ''}.
+              </P>
+            ) : null}
             {INSTAGRAM ? (
-              <Botao texto="Siga no Instagram" icone="abrir" aoTocar={() => Linking.openURL(INSTAGRAM)} />
+              <>
+                <P>Sugestões, dúvidas ou um artigo que ficou de fora? Fale comigo no Instagram.</P>
+                <View style={{ marginTop: 4 }}>
+                  <Botao
+                    texto={`@${INSTAGRAM}`}
+                    icone="abrir"
+                    principal
+                    aoTocar={() => Linking.openURL(`https://www.instagram.com/${INSTAGRAM}/`)}
+                  />
+                </View>
+              </>
             ) : null}
           </Cartao>
         </>
