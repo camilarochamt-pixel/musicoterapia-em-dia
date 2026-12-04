@@ -1,6 +1,55 @@
 {
-  "atualizado_em": "2026-12-03T18:39:51.195Z",
+  "atualizado_em": "2026-12-04T12:04:20.306Z",
   "dias": [
+    {
+      "data": "2026-12-04",
+      "intro": "2 artigos novos, ambos do PubMed (a Europe PMC estava fora do ar nesta execução). Período: 01/12 a 04/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Programa estruturado de escuta musical melhora o sono de idosos (ensaio clínico randomizado, n = 238)",
+          "texto": "Na China, 238 idosos de 60 a 80 anos que vivem na comunidade foram sorteados para um programa de escuta musical de 6 semanas, com música lenta e adaptada à cultura deles, ou para um grupo controle, com avaliador cego. O grupo música teve uma queda maior no índice de qualidade do sono de Pittsburgh (PSQI): cerca de 1,5 ponto a mais que o controle. As maiores melhoras foram na eficiência do sono e nos distúrbios do sono. Para a prática, é uma evidência de bom tamanho de que um programa de escuta estruturado, barato e fácil de aplicar pode ajudar no sono de idosos.",
+          "artigo_id": "10-3389-fpubh-2026-1937126"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Equipe de radio-oncologia apoia criar um serviço de musicoterapia, mas conhece pouco a profissão (estudo transversal, n = 80)",
+          "texto": "Num grande centro de câncer canadense, 80 profissionais de radio-oncologia (94% dos convidados) responderam a um questionário anônimo. Quase todos (95%) acham a musicoterapia relevante para os pacientes, sobretudo para ansiedade e sofrimento emocional, e 87,5% apoiam um programa piloto. Mesmo assim, só 21% entendem a musicoterapia como terapia clínica feita por profissional formado, e só 5% conheciam a diretriz SIO-ASCO que a recomenda na oncologia. Para quem quer abrir um serviço, o estudo mostra que o apoio da equipe existe, mas que educar a equipe sobre o papel do musicoterapeuta faz parte da implantação.",
+          "artigo_id": "10-7759-cureus-118967"
+        }
+      ],
+      "notas": [
+        "Só houve 2 artigos novos e relevantes no período, então não há um terceiro destaque."
+      ],
+      "artigos": [
+        {
+          "id": "10-3389-fpubh-2026-1937126",
+          "data": "2026-12-04",
+          "tema": "Demência e envelhecimento",
+          "titulo": "A randomized controlled trial of a structured music-listening program on self-reported sleep quality among community-dwelling older adults.",
+          "titulo_pt": "Ensaio clínico randomizado de um programa estruturado de escuta musical sobre a qualidade do sono autorrelatada em idosos que vivem na comunidade.",
+          "autores": "Hu et al.",
+          "revista": "Frontiers in Public Health",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.3389/fpubh.2026.1937126",
+          "resumo": "Duzentos e trinta e oito idosos de 60 a 80 anos foram sorteados para 6 semanas de escuta musical estruturada com música lenta ou para um grupo controle. O grupo música teve redução maior no PSQI (β = −1,48; IC 95% −2,32 a −0,64; p < 0,001), com melhora na eficiência do sono e nos distúrbios do sono. Registro ChiCTR2500103647."
+        },
+        {
+          "id": "10-7759-cureus-118967",
+          "data": "2026-12-04",
+          "tema": "Dor e cuidados paliativos",
+          "titulo": "Feasibility of Developing a Music Therapy Program for Radiation Oncology Outpatients at a Large Canadian Cancer Center: A Cross-Sectional Survey.",
+          "titulo_pt": "Viabilidade de criar um programa de musicoterapia para pacientes ambulatoriais de radio-oncologia num grande centro de câncer canadense: um levantamento transversal.",
+          "autores": "Pan et al.",
+          "revista": "Cureus",
+          "ano": "2026",
+          "tipo_estudo": "estudo transversal (questionário com a equipe)",
+          "link": "https://doi.org/10.7759/cureus.118967",
+          "resumo": "Oitenta profissionais de radio-oncologia responderam a um questionário de 19 itens: 95% consideram a musicoterapia relevante para os pacientes e 87,5% apoiam um programa piloto. Porém, poucos a reconhecem como disciplina clínica (21%) ou conhecem a diretriz SIO-ASCO (5%); as principais preocupações foram equipe e espaço, custo e fluxo de trabalho."
+        }
+      ]
+    },
     {
       "data": "2026-12-03",
       "intro": "6 artigos novos (5 do PubMed, 1 só no Europe PMC — um preprint; um dos artigos do PubMed veio pela busca do Europe PMC). Período: 30/11 a 03/12/2026.",
