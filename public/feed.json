@@ -1,6 +1,55 @@
 {
-  "atualizado_em": "2026-12-04T12:04:20.306Z",
+  "atualizado_em": "2026-12-05T11:42:25.042Z",
   "dias": [
+    {
+      "data": "2026-12-05",
+      "intro": "2 artigos novos, ambos do PubMed (a Europe PMC não respondeu nesta execução). Período: 02/12 a 05/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Musicoterapia na UTI neonatal leva os pais a cantar mais para o bebê depois da alta (coorte prospectiva, n = 127)",
+          "texto": "Pesquisadores acompanharam por seis meses após a alta 127 prematuros (menos de 32 semanas) e seus pais: 65 famílias tiveram musicoterapia individual na UTI neonatal, centrada no canto dirigido ao bebê, e 62 tiveram cuidado padrão. Os dois grupos continuaram cantando em casa, mas o grupo da musicoterapia cantou com mais frequência a partir do segundo mês. Mais sessões na UTI, atitude positiva dos pais em relação à música como recurso terapêutico, mais formação musical e menos irmãos previram o canto continuado; depressão pós-parto e sofrimento psicológico não. Para a prática, reforça que a musicoterapia neonatal centrada nos pais tem efeito que vai além da internação e que o número de sessões importa.",
+          "artigo_id": "10-1016-j-earlhumdev-2026-106731"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Musicoterapia dos cinco elementos com guzheng ao vivo e restauração mental ligada ao sono (estudo pré e pós-intervenção, n = 66)",
+          "texto": "Sessenta e seis adultos com diferentes níveis de estresse e insônia receberam uma sessão de uma hora de musicoterapia dos cinco elementos (tradição chinesa), com guzheng tocado ao vivo e improvisado, com EEG portátil antes e depois. Os índices de atenção e meditação do EEG melhoraram após a sessão, e o quanto o participante gostou da música previu a efetividade percebida e a intenção de continuar. Sem grupo controle e com uma única sessão, o estudo sugere apenas efeito de curto prazo, mas mostra que a preferência musical pesa na adesão a intervenções para o sono.",
+          "artigo_id": "10-1016-j-evalprogplan-2026-102847"
+        }
+      ],
+      "notas": [
+        "Só houve 2 artigos novos e relevantes no período, então não há um terceiro destaque."
+      ],
+      "artigos": [
+        {
+          "id": "10-1016-j-earlhumdev-2026-106731",
+          "data": "2026-12-05",
+          "tema": "Neonatal e pediatria",
+          "titulo": "Music therapy in the NICU is Associated with more frequent parental-led infant-directed singing after discharge- A prospective observational cohort study.",
+          "titulo_pt": "Musicoterapia na UTI neonatal está associada a canto dirigido ao bebê mais frequente, conduzido pelos pais, após a alta — um estudo de coorte observacional prospectivo.",
+          "autores": "Epstein et al.",
+          "revista": "Early Human Development",
+          "ano": "2026",
+          "tipo_estudo": "coorte prospectiva observacional",
+          "link": "https://doi.org/10.1016/j.earlhumdev.2026.106731",
+          "resumo": "Cento e vinte e sete prematuros (< 32 semanas) e seus pais foram acompanhados mensalmente por seis meses após a alta, comparando famílias que tiveram musicoterapia individual na UTI neonatal (n = 65) com cuidado padrão (n = 62). O grupo musicoterapia relatou canto dirigido ao bebê mais frequente a partir do segundo mês (p < 0,05). O canto continuado foi previsto por mais sessões na UTI, atitude positiva dos pais, mais formação musical e menos irmãos, mas não por depressão pós-parto (EPDS) nem por sofrimento psicológico após a alta."
+        },
+        {
+          "id": "10-1016-j-evalprogplan-2026-102847",
+          "data": "2026-12-05",
+          "tema": "Saúde mental",
+          "titulo": "Guzheng five-element music therapy intervention and sleep-related mental restoration: Experiential appraisal and EEG evidence across varying stress and insomnia levels.",
+          "titulo_pt": "Intervenção de musicoterapia dos cinco elementos com guzheng e restauração mental relacionada ao sono: avaliação da experiência e evidências de EEG em diferentes níveis de estresse e insônia.",
+          "autores": "Si et al.",
+          "revista": "Evaluation and Program Planning",
+          "ano": "2026",
+          "tipo_estudo": "estudo pré e pós-intervenção (sem grupo controle)",
+          "link": "https://doi.org/10.1016/j.evalprogplan.2026.102847",
+          "resumo": "Sessenta e seis adultos receberam uma sessão de uma hora de guzheng ao vivo seguindo a sequência dos cinco elementos, com medidas de atenção e meditação por EEG portátil (MindWave Mobile) antes e depois. Os parâmetros de EEG melhoraram após a sessão, e o estresse percebido mediou a relação de neuroticismo e insônia com a atenção. Gostar da música previu a efetividade percebida, que por sua vez previu a intenção de continuar e recomendar a intervenção."
+        }
+      ]
+    },
     {
       "data": "2026-12-04",
       "intro": "2 artigos novos, ambos do PubMed (a Europe PMC estava fora do ar nesta execução). Período: 01/12 a 04/12/2026.",
