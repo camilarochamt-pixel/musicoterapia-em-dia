@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { Linking, StyleSheet, Text, View } from 'react-native';
 
 import { Botao, Cartao, estilos as ui, Tela, TituloSecao } from '@/components/ui';
-import { AUTORA, INSTAGRAM, NOME_APP, PROFISSAO } from '@/constants/site';
+import { AUTORA, GOATCOUNTER, INSTAGRAM, NOME_APP, PROFISSAO } from '@/constants/site';
 import { useCores } from '@/constants/theme';
 
 function P({ children }: { children: ReactNode }) {
@@ -67,6 +67,12 @@ export default function Sobre() {
         <P>
           Não pedimos cadastro e não coletamos dados pessoais. Seus favoritos ficam guardados só no seu aparelho.
         </P>
+        {GOATCOUNTER ? (
+          <P>
+            Contamos as visitas de forma anônima, com o <B>GoatCounter</B>, sem cookies, só para saber quantas pessoas usam
+            a página.
+          </P>
+        ) : null}
       </Cartao>
 
       {AUTORA || INSTAGRAM ? (

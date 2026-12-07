@@ -9,6 +9,10 @@ export const AUTORA = 'Camila Rocha';
 export const PROFISSAO = 'musicoterapeuta';
 export const INSTAGRAM = 'mt.camilarocha'; // só o @, sem o link
 
+// Contador de visitas anônimo (goatcounter.com, sem cookies): o "código" do painel,
+// ex.: 'musicoterapiaemdia' para musicoterapiaemdia.goatcounter.com. Vazio = não conta.
+export const GOATCOUNTER = '';
+
 // Endereço público da página, usado pelo app nativo (iPhone/Android) quando for para as lojas.
 export const SITE_URL = '';
 

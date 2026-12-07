@@ -2,6 +2,7 @@ import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import 'react-native-reanimated';
 
+import { ContadorVisitas } from '@/components/ContadorVisitas';
 import { useColorScheme } from '@/components/useColorScheme';
 import { cores } from '@/constants/theme';
 import { FavoritosProvider } from '@/lib/favoritos';
@@ -27,6 +28,7 @@ export default function RootLayout() {
       <FeedProvider>
         <FavoritosProvider>
           <StatusBar style={esquema === 'dark' ? 'light' : 'dark'} />
+          <ContadorVisitas />
           <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: c.fundo } }}>
             <Stack.Screen name="(tabs)" />
             <Stack.Screen name="artigo" options={{ title: 'Artigo' }} />
