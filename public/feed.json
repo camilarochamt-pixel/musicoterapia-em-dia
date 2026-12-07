@@ -1,6 +1,55 @@
 {
-  "atualizado_em": "2026-12-05T11:42:25.042Z",
+  "atualizado_em": "2026-12-07T11:26:45.725Z",
   "dias": [
+    {
+      "data": "2026-12-07",
+      "intro": "2 artigos novos, ambos do PubMed (a Europe PMC respondeu, mas não trouxe nenhum registro novo no período). Período: 04/12 a 07/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Musicoterapia na insuficiência cardíaca: uma revisão sistemática",
+          "texto": "Os autores revisaram MEDLINE, Embase, Web of Science e CINAHL (até agosto de 2024) em busca de ensaios clínicos e coortes sobre música ou terapias auditivas em pessoas com insuficiência cardíaca crônica; de 639 registros, sete estudos foram incluídos, dois deles ensaios randomizados. Em um ensaio, ouvir música clássica diariamente por 90 dias melhorou a qualidade de vida em comparação com o cuidado padrão; no outro, relaxamento com sons da natureza reduziu mais a fadiga em pacientes internados, sem eventos adversos relatados. Os estudos não randomizados sugerem melhora da função autonômica, queda de marcadores inflamatórios e menos eventos de insuficiência cardíaca, mas a heterogeneidade impediu a meta-análise. Para a prática, indica que intervenções musicais são seguras e promissoras para qualidade de vida e fadiga na cardiologia, mas a evidência ainda é pequena e pede ensaios maiores e padronizados.",
+          "artigo_id": "10-1016-j-ahjo-2026-101019"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Massagem de endorfina feita pelo parceiro, com música relaxante, antes da cesárea (ensaio quase randomizado, n = 64 analisadas)",
+          "texto": "Oitenta gestantes com cesárea eletiva foram alocadas para receber, na manhã da cirurgia, 20 minutos de massagem de endorfina aplicada pelo parceiro acompanhada de música relaxante, ou cuidados de enfermagem de rotina; 64 entraram na análise final. O grupo intervenção teve ansiedade-estado (STAI) bem menor, cortisol sérico mais baixo e uma redução modesta da dor (VAS), sem diferença na ansiedade-traço. Como música e massagem foram oferecidas juntas, não é possível separar o efeito da música, e os próprios autores pedem ensaios maiores, com registro prospectivo e grupo controle de atenção. Ainda assim, é uma opção não farmacológica de baixo custo que envolve o parceiro num momento de alta ansiedade pré-operatória.",
+          "artigo_id": "10-1186-s12884-026-09977-3"
+        }
+      ],
+      "notas": [
+        "Só houve 2 artigos novos e relevantes no período, então não há um terceiro destaque."
+      ],
+      "artigos": [
+        {
+          "id": "10-1016-j-ahjo-2026-101019",
+          "data": "2026-12-07",
+          "tema": "Cardiologia",
+          "titulo": "Music therapy in heart failure: A systematic review.",
+          "titulo_pt": "Musicoterapia na insuficiência cardíaca: uma revisão sistemática.",
+          "autores": "Eskander et al.",
+          "revista": "American Heart Journal Plus: Cardiology Research and Practice",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática",
+          "link": "https://doi.org/10.1016/j.ahjo.2026.101019",
+          "resumo": "Revisão sistemática de sete estudos (dois ensaios randomizados e cinco não randomizados) sobre música e terapias auditivas na insuficiência cardíaca crônica, com síntese narrativa por causa da heterogeneidade. Os ensaios mostraram melhora da qualidade de vida com música clássica diária por 90 dias e maior redução da fadiga com relaxamento e sons da natureza, sem eventos adversos. Os estudos observacionais sugerem melhora autonômica, redução de marcadores inflamatórios e de estresse e menos eventos de insuficiência cardíaca, sobretudo em idosos."
+        },
+        {
+          "id": "10-1186-s12884-026-09977-3",
+          "data": "2026-12-07",
+          "tema": "Obstetrícia e período perioperatório",
+          "titulo": "Effect of partner-administered endorphin massage before cesarean birth on preoperative anxiety and pain: a quasi-randomised controlled trial.",
+          "titulo_pt": "Efeito da massagem de endorfina aplicada pelo parceiro antes da cesárea sobre a ansiedade e a dor pré-operatórias: um ensaio controlado quase randomizado.",
+          "autores": "Topsakal et al.",
+          "revista": "BMC Pregnancy and Childbirth",
+          "ano": "2026",
+          "tipo_estudo": "ensaio controlado quase randomizado",
+          "link": "https://doi.org/10.1186/s12884-026-09977-3",
+          "resumo": "Em um hospital universitário na Turquia, gestantes com cesárea eletiva receberam 20 minutos de massagem de endorfina pelo parceiro acompanhada de música relaxante (n = 33 analisadas) ou cuidados de rotina (n = 31). A intervenção reduziu a ansiedade-estado (diferença ajustada de −10,5 pontos no STAI), o cortisol sérico (−3,5) e, de forma modesta, a dor (−0,84 na VAS), sem efeito na ansiedade-traço. A música fez parte de uma intervenção combinada, por isso seu efeito isolado não pode ser estimado."
+        }
+      ]
+    },
     {
       "data": "2026-12-05",
       "intro": "2 artigos novos, ambos do PubMed (a Europe PMC não respondeu nesta execução). Período: 02/12 a 05/12/2026.",
