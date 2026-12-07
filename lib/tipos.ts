@@ -15,6 +15,8 @@ export type Artigo = {
 export type Destaque = {
   ordem: number;
   titulo: string;
+  estudo?: string; // tipo de estudo, ex.: "ensaio clínico randomizado"
+  participantes?: string; // ex.: "105 participantes"
   texto: string;
   artigo_id?: string;
 };

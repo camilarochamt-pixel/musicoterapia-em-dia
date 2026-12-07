@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T11:26:45.725Z",
+  "atualizado_em": "2026-12-07T11:34:23.814Z",
   "dias": [
     {
       "data": "2026-12-07",
@@ -9,11 +9,14 @@
           "ordem": 1,
           "titulo": "Musicoterapia na insuficiência cardíaca: uma revisão sistemática",
           "texto": "Os autores revisaram MEDLINE, Embase, Web of Science e CINAHL (até agosto de 2024) em busca de ensaios clínicos e coortes sobre música ou terapias auditivas em pessoas com insuficiência cardíaca crônica; de 639 registros, sete estudos foram incluídos, dois deles ensaios randomizados. Em um ensaio, ouvir música clássica diariamente por 90 dias melhorou a qualidade de vida em comparação com o cuidado padrão; no outro, relaxamento com sons da natureza reduziu mais a fadiga em pacientes internados, sem eventos adversos relatados. Os estudos não randomizados sugerem melhora da função autonômica, queda de marcadores inflamatórios e menos eventos de insuficiência cardíaca, mas a heterogeneidade impediu a meta-análise. Para a prática, indica que intervenções musicais são seguras e promissoras para qualidade de vida e fadiga na cardiologia, mas a evidência ainda é pequena e pede ensaios maiores e padronizados.",
-          "artigo_id": "10-1016-j-ahjo-2026-101019"
+          "artigo_id": "10-1016-j-ahjo-2026-101019",
+          "estudo": "revisão sistemática"
         },
         {
           "ordem": 2,
-          "titulo": "Massagem de endorfina feita pelo parceiro, com música relaxante, antes da cesárea (ensaio quase randomizado, n = 64 analisadas)",
+          "titulo": "Massagem de endorfina feita pelo parceiro, com música relaxante, antes da cesárea",
+          "estudo": "ensaio quase randomizado",
+          "participantes": "64 analisadas",
           "texto": "Oitenta gestantes com cesárea eletiva foram alocadas para receber, na manhã da cirurgia, 20 minutos de massagem de endorfina aplicada pelo parceiro acompanhada de música relaxante, ou cuidados de enfermagem de rotina; 64 entraram na análise final. O grupo intervenção teve ansiedade-estado (STAI) bem menor, cortisol sérico mais baixo e uma redução modesta da dor (VAS), sem diferença na ansiedade-traço. Como música e massagem foram oferecidas juntas, não é possível separar o efeito da música, e os próprios autores pedem ensaios maiores, com registro prospectivo e grupo controle de atenção. Ainda assim, é uma opção não farmacológica de baixo custo que envolve o parceiro num momento de alta ansiedade pré-operatória.",
           "artigo_id": "10-1186-s12884-026-09977-3"
         }
@@ -56,13 +59,17 @@
       "destaques": [
         {
           "ordem": 1,
-          "titulo": "Musicoterapia na UTI neonatal leva os pais a cantar mais para o bebê depois da alta (coorte prospectiva, n = 127)",
+          "titulo": "Musicoterapia na UTI neonatal leva os pais a cantar mais para o bebê depois da alta",
+          "estudo": "coorte prospectiva",
+          "participantes": "127 participantes",
           "texto": "Pesquisadores acompanharam por seis meses após a alta 127 prematuros (menos de 32 semanas) e seus pais: 65 famílias tiveram musicoterapia individual na UTI neonatal, centrada no canto dirigido ao bebê, e 62 tiveram cuidado padrão. Os dois grupos continuaram cantando em casa, mas o grupo da musicoterapia cantou com mais frequência a partir do segundo mês. Mais sessões na UTI, atitude positiva dos pais em relação à música como recurso terapêutico, mais formação musical e menos irmãos previram o canto continuado; depressão pós-parto e sofrimento psicológico não. Para a prática, reforça que a musicoterapia neonatal centrada nos pais tem efeito que vai além da internação e que o número de sessões importa.",
           "artigo_id": "10-1016-j-earlhumdev-2026-106731"
         },
         {
           "ordem": 2,
-          "titulo": "Musicoterapia dos cinco elementos com guzheng ao vivo e restauração mental ligada ao sono (estudo pré e pós-intervenção, n = 66)",
+          "titulo": "Musicoterapia dos cinco elementos com guzheng ao vivo e restauração mental ligada ao sono",
+          "estudo": "estudo pré e pós-intervenção",
+          "participantes": "66 participantes",
           "texto": "Sessenta e seis adultos com diferentes níveis de estresse e insônia receberam uma sessão de uma hora de musicoterapia dos cinco elementos (tradição chinesa), com guzheng tocado ao vivo e improvisado, com EEG portátil antes e depois. Os índices de atenção e meditação do EEG melhoraram após a sessão, e o quanto o participante gostou da música previu a efetividade percebida e a intenção de continuar. Sem grupo controle e com uma única sessão, o estudo sugere apenas efeito de curto prazo, mas mostra que a preferência musical pesa na adesão a intervenções para o sono.",
           "artigo_id": "10-1016-j-evalprogplan-2026-102847"
         }
@@ -105,13 +112,17 @@
       "destaques": [
         {
           "ordem": 1,
-          "titulo": "Programa estruturado de escuta musical melhora o sono de idosos (ensaio clínico randomizado, n = 238)",
+          "titulo": "Programa estruturado de escuta musical melhora o sono de idosos",
+          "estudo": "ensaio clínico randomizado",
+          "participantes": "238 participantes",
           "texto": "Na China, 238 idosos de 60 a 80 anos que vivem na comunidade foram sorteados para um programa de escuta musical de 6 semanas, com música lenta e adaptada à cultura deles, ou para um grupo controle, com avaliador cego. O grupo música teve uma queda maior no índice de qualidade do sono de Pittsburgh (PSQI): cerca de 1,5 ponto a mais que o controle. As maiores melhoras foram na eficiência do sono e nos distúrbios do sono. Para a prática, é uma evidência de bom tamanho de que um programa de escuta estruturado, barato e fácil de aplicar pode ajudar no sono de idosos.",
           "artigo_id": "10-3389-fpubh-2026-1937126"
         },
         {
           "ordem": 2,
-          "titulo": "Equipe de radio-oncologia apoia criar um serviço de musicoterapia, mas conhece pouco a profissão (estudo transversal, n = 80)",
+          "titulo": "Equipe de radio-oncologia apoia criar um serviço de musicoterapia, mas conhece pouco a profissão",
+          "estudo": "estudo transversal",
+          "participantes": "80 participantes",
           "texto": "Num grande centro de câncer canadense, 80 profissionais de radio-oncologia (94% dos convidados) responderam a um questionário anônimo. Quase todos (95%) acham a musicoterapia relevante para os pacientes, sobretudo para ansiedade e sofrimento emocional, e 87,5% apoiam um programa piloto. Mesmo assim, só 21% entendem a musicoterapia como terapia clínica feita por profissional formado, e só 5% conheciam a diretriz SIO-ASCO que a recomenda na oncologia. Para quem quer abrir um serviço, o estudo mostra que o apoio da equipe existe, mas que educar a equipe sobre o papel do musicoterapeuta faz parte da implantação.",
           "artigo_id": "10-7759-cureus-118967"
         }
@@ -154,19 +165,25 @@
       "destaques": [
         {
           "ordem": 1,
-          "titulo": "Música contra a ansiedade na retirada de gesso em crianças (ensaio clínico randomizado, n = 105)",
+          "titulo": "Música contra a ansiedade na retirada de gesso em crianças",
+          "estudo": "ensaio clínico randomizado",
+          "participantes": "105 participantes",
           "texto": "Num hospital do Irã, 105 crianças de 8 a 12 anos que iam retirar o gesso foram sorteadas para três grupos: ouvir música (distração passiva), jogar videogame num tablet (distração ativa) ou cuidado de rotina. O grupo música teve menos ansiedade que o controle, além de frequência cardíaca e expressão emocional mais baixas que os outros dois grupos (frequência cardíaca cerca de 7 bpm menor que o controle). Para a prática, sugere que uma intervenção musical simples e barata pode funcionar melhor que telas como apoio em procedimentos pediátricos que geram medo.",
           "artigo_id": "10-34172-jcs-35024"
         },
         {
           "ordem": 2,
-          "titulo": "Como o \"princípio de iso\" atua no cérebro e no corpo (estudo experimental com fMRI e VFC, n = 30)",
+          "titulo": "Como o \"princípio de iso\" atua no cérebro e no corpo",
+          "estudo": "estudo experimental com fMRI e VFC",
+          "participantes": "30 participantes",
           "texto": "O princípio de iso começa com música que combina com o estado emocional da pessoa e vai mudando aos poucos até o estado desejado. Trinta mulheres após um término amoroso ouviram uma sequência iso (triste → calma → alegre) ou uma sequência controle (alegre → calma → alegre) enquanto passavam por ressonância funcional e registro da variabilidade da frequência cardíaca (VFC). A sequência iso se associou a maior atividade parassimpática e a menor ativação autonômica depois da escuta, além de maior conectividade auditivo-límbica no início e de redes pré-frontais de regulação ao longo da sequência. Os autores propõem um mecanismo em duas etapas (ressonância afetiva e depois regulação \"de cima para baixo\"), o que dá base neurofisiológica para uma técnica muito usada na clínica.",
           "artigo_id": "10-1038-s41398-026-04438-z"
         },
         {
           "ordem": 3,
-          "titulo": "Música barroca e ansiedade na depressão maior (estudo de métodos mistos, n = 18)",
+          "titulo": "Música barroca e ansiedade na depressão maior",
+          "estudo": "estudo de métodos mistos",
+          "participantes": "18 participantes",
           "texto": "Na França, 18 pacientes com depressão maior grave e ansiedade alta responderam a escalas antes e depois de ouvir uma playlist barroca de 31 minutos e foram entrevistados sobre a experiência. A ansiedade-estado (STAI) caiu e a fluidez de consciência aumentou depois da escuta; nas entrevistas apareceram relatos de imaginação e emoção. A amostra é pequena e não há grupo controle, então os achados são exploratórios. Ainda assim, apoiam o uso da escuta musical como complemento no cuidado de pacientes deprimidos com ansiedade.",
           "artigo_id": "10-1371-journal-pone-0346172"
         }
@@ -261,7 +278,9 @@
       "destaques": [
         {
           "ordem": 1,
-          "titulo": "Música durante a cirurgia em doadores vivos de fígado (ensaio clínico randomizado, n = 90)",
+          "titulo": "Música durante a cirurgia em doadores vivos de fígado",
+          "estudo": "ensaio clínico randomizado",
+          "participantes": "90 participantes",
           "texto": "Pesquisadores turcos dividiram 90 doadores vivos de fígado em três grupos (música escolhida pelo paciente, silêncio e controle, 30 em cada) e ofereceram 30 minutos de música a partir da indução anestésica. Na comparação direta entre grupos após a intervenção, não houve diferença significativa nos parâmetros hemodinâmicos. Já as interações grupo × tempo foram significativas para frequência de pulso, pressão sistólica e cortisol, com as maiores reduções no grupo música. Para a prática, o estudo reforça que a música preferida no intraoperatório tende a atenuar respostas de estresse. Os próprios autores, porém, pedem cautela: o resultado não prova benefício clínico definitivo, e o registro do ensaio foi retrospectivo.",
           "artigo_id": "10-1186-s12906-026-05586-x"
         }
@@ -291,19 +310,22 @@
       "destaques": [
         {
           "ordem": 1,
-          "titulo": "Intervenções musicais perioperatórias em cirurgia de câncer de mama — revisão sistemática e meta-análise (Hu et al., Frontiers in Oncology)",
+          "titulo": "Intervenções musicais perioperatórias em cirurgia de câncer de mama",
+          "estudo": "revisão sistemática e meta-análise",
           "texto": "Os autores reuniram 18 ensaios clínicos randomizados, com 1.728 pacientes submetidas a cirurgia de câncer de mama, comparando intervenções musicais perioperatórias com cuidados habituais. A música reduziu significativamente ansiedade, depressão e dor pós-operatórias, além de pressão arterial sistólica e diastólica e frequência cardíaca, com efeitos que variaram conforme o momento da intervenção e o modo de reprodução da música. A heterogeneidade foi alta em alguns desfechos (por exemplo, I² = 91% para ansiedade), o que pede cautela. Para a prática, reforça a música como recurso seguro e de baixo custo no cuidado oncológico cirúrgico e indica que o protocolo (quando e como oferecer) importa.",
           "artigo_id": "10-3389-fonc-2026-1879096"
         },
         {
           "ordem": 2,
-          "titulo": "MELODY: música durante a criação de fístula arteriovenosa — ensaio clínico randomizado (Balachandran Nair et al., The Journal of Vascular Access)",
+          "titulo": "MELODY: música durante a criação de fístula arteriovenosa",
+          "estudo": "ensaio clínico randomizado",
           "texto": "Em 76 adultos operados acordados, sob anestesia local, o grupo que ouviu música instrumental de sua preferência em fones com cancelamento de ruído foi comparado a um grupo exposto ao ruído habitual da sala cirúrgica. No grupo com música, o cortisol sérico caiu (de 438 para 331 nmol/L) e os escores de ansiedade e depressão (HADS) melhoraram, enquanto no grupo controle ambos pioraram; a dor pós-operatória também foi menor (VAS mediana 2 vs. 4). Não houve diferença entre os grupos em pressão arterial média e frequência cardíaca. Trata-se de música receptiva (sem musicoterapeuta), mas o estudo traz marcadores biológicos que sustentam o uso de música preferida do paciente em procedimentos com o paciente acordado.",
           "artigo_id": "10-1177-11297298261505926"
         },
         {
           "ordem": 3,
-          "titulo": "Estimulação Auditiva Rítmica (RAS) para transtornos funcionais da marcha — série de casos (Hebb et al., Journal of Neurologic Physical Therapy)",
+          "titulo": "Estimulação Auditiva Rítmica (RAS) para transtornos funcionais da marcha",
+          "estudo": "série de casos",
           "texto": "Dez adultos com transtorno funcional da marcha crônico receberam um programa ambulatorial de RAS, técnica da musicoterapia neurológica, adaptado e conduzido em conjunto por fisioterapeutas e musicoterapeutas neurológicos. O estudo mostrou viabilidade, com boas taxas de retenção e de coleta de dados, e integração bem-sucedida ao atendimento em diferentes centros; também foram coletadas medidas de mobilidade, velocidade de marcha e equilíbrio antes, depois e após 3 meses. É um estudo pequeno, sem grupo controle, mas abre caminho para o trabalho interdisciplinar de musicoterapeutas com transtornos neurológicos funcionais.",
           "artigo_id": "10-1097-npt-0000000000000587"
         }

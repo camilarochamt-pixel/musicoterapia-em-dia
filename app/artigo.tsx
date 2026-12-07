@@ -64,7 +64,7 @@ export default function TelaArtigo() {
 
       <View style={estilos.chips}>
         <Chip texto={artigo.tema} />
-        <SeloEstudo tipo={artigo.tipo_estudo} />
+        <SeloEstudo tipo={artigo.tipo_estudo} participantes={destaque?.participantes} />
       </View>
 
       <Text style={[ui.tituloSerif, estilos.titulo, { color: c.texto }]}>{tituloMostrado}</Text>

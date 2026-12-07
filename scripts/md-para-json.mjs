@@ -39,6 +39,36 @@ function idDoLink(url, titulo) {
     .slice(0, 80);
 }
 
+// Palavras com que costuma começar o tipo de estudo no parênteses do destaque.
+const TIPO_ESTUDO = /^(ensaio|revis|meta|estudo|coorte|caso|relato|s[eé]rie|protocolo|an[aá]lise|piloto|quase|transversal|qualitativ|m[eé]todos|preprint|experiment|levantamento)/i;
+
+/**
+ * Tira do fim do título do destaque o parênteses com o tipo de estudo e o "n":
+ * "Título (ensaio clínico randomizado, n = 105)" →
+ * { titulo: "Título", estudo: "ensaio clínico randomizado", participantes: "105 participantes" }
+ */
+function separarEstudo(tituloCompleto) {
+  // Formato dos primeiros dias: "Título — tipo de estudo (Autor et al., Revista)".
+  // Autor e revista já aparecem na página do artigo.
+  const titulo = tituloCompleto.replace(/\s*\([^()]*\bet al\.[^()]*\)\s*$/, '');
+  const traco = titulo.match(/^(.*\S)\s+[—–-]\s+([^—–]+)$/);
+  if (traco && TIPO_ESTUDO.test(traco[2])) return { titulo: traco[1], estudo: traco[2].trim() };
+
+  const m = titulo.match(/^(.*\S)\s*\(([^()]+)\)\s*$/);
+  if (!m) return { titulo };
+  let participantes;
+  const partes = [];
+  for (const parte of m[2].split(/,\s*/)) {
+    const n = parte.match(/^n\s*=\s*(.+)$/i);
+    if (n) participantes = /^[\d.\s]+$/.test(n[1]) ? `${n[1].trim()} participantes` : n[1].trim();
+    else partes.push(parte.trim());
+  }
+  const estudo = partes.join(', ');
+  // Parênteses que não fala do estudo (ex.: nome de um ensaio) fica no título.
+  if (!participantes && !TIPO_ESTUDO.test(estudo)) return { titulo };
+  return { titulo: m[1], estudo: estudo || undefined, participantes };
+}
+
 function palavras(s) {
   return new Set(
     s
@@ -118,7 +148,7 @@ function parseDia(texto, data) {
     } else if (secao === 'destaques') {
       const m = linha.match(/^\*\*(\d+)\.\s*(.+?)\*\*\s*$/);
       if (m) {
-        destaques.push({ ordem: Number(m[1]), titulo: limpar(m[2]), texto: '' });
+        destaques.push({ ordem: Number(m[1]), ...separarEstudo(limpar(m[2])), texto: '' });
       } else if (/^\*[^*].*\*$/.test(linha.trim())) {
         notas.push(tirarItalico(linha));
       } else if (linha.trim() && destaques.length) {
@@ -152,7 +182,11 @@ function parseDia(texto, data) {
         melhor = a;
       }
     }
-    if (melhor && melhorNota >= 4) d.artigo_id = melhor.id;
+    if (melhor && melhorNota >= 4) {
+      d.artigo_id = melhor.id;
+      // Sem parênteses no título: usa o tipo de estudo do próprio artigo no selo.
+      if (!d.estudo && melhor.tipo_estudo) d.estudo = melhor.tipo_estudo;
+    }
   }
 
   return { data, intro: limpar(intro.join(' ')), destaques, notas, artigos };

@@ -2,7 +2,7 @@ import { router } from 'expo-router';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { CartaoArtigo } from '@/components/CartaoArtigo';
-import { estilos as ui, TituloSecao } from '@/components/ui';
+import { SeloEstudo, estilos as ui, TituloSecao } from '@/components/ui';
 import { useCores } from '@/constants/theme';
 import { diaMes, rotuloRelativo } from '@/lib/datas';
 import type { Destaque, Dia } from '@/lib/tipos';
@@ -30,6 +30,7 @@ function CartaoDestaque({ d }: { d: Destaque }) {
         <Text style={[estilos.kicker, { color: c.destaque }]}>Destaque</Text>
       </View>
       <Text style={[ui.tituloSerif, estilos.destaqueTitulo, { color: c.texto }]}>{d.titulo}</Text>
+      <SeloEstudo tipo={d.estudo} participantes={d.participantes} estilo={{ marginTop: 10 }} />
       <Text numberOfLines={5} style={[estilos.destaqueTexto, { color: c.texto }]}>
         {d.texto}
       </Text>

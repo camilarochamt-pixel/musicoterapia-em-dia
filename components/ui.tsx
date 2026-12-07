@@ -97,18 +97,20 @@ export function Chip({
   forte,
   aoTocar,
   estilo,
+  linhas = 1,
 }: {
   texto: string;
   ativo?: boolean;
   forte?: boolean;
   aoTocar?: () => void;
   estilo?: ViewStyle;
+  linhas?: number;
 }) {
   const c = useCores();
   const fundo = ativo ? c.primaria : forte ? c.destaqueSuave : c.primariaSuave;
   const cor = ativo ? c.sobrePrimaria : forte ? c.destaque : c.primaria;
   const conteudo = (
-    <Text style={[estilos.chipTexto, { color: cor }]} numberOfLines={1}>
+    <Text style={[estilos.chipTexto, { color: cor }]} numberOfLines={linhas}>
       {texto}
     </Text>
   );
@@ -124,9 +126,26 @@ export function Chip({
   );
 }
 
-export function SeloEstudo({ tipo }: { tipo: string }) {
-  if (!tipo) return null;
-  return <Chip texto={tipo} forte={evidenciaForte(tipo)} estilo={{ alignSelf: 'flex-start', maxWidth: '85%' }} />;
+/** Selo com o tipo de estudo e, quando houver, o número de participantes. */
+export function SeloEstudo({
+  tipo,
+  participantes,
+  estilo,
+}: {
+  tipo?: string;
+  participantes?: string;
+  estilo?: ViewStyle;
+}) {
+  const texto = [tipo, participantes].filter(Boolean).join(' · ');
+  if (!texto) return null;
+  return (
+    <Chip
+      texto={texto}
+      forte={evidenciaForte(tipo ?? '')}
+      linhas={2}
+      estilo={{ alignSelf: 'flex-start', maxWidth: '100%', borderRadius: 14, ...estilo }}
+    />
+  );
 }
 
 export function TituloSecao({ children, estilo }: { children: ReactNode; estilo?: TextStyle }) {
