@@ -1,6 +1,76 @@
 {
-  "atualizado_em": "2026-12-07T11:34:23.814Z",
+  "atualizado_em": "2026-12-08T12:58:55.257Z",
   "dias": [
+    {
+      "data": "2026-12-08",
+      "intro": "3 artigos novos, todos do PubMed (a Europe PMC respondeu, mas não trouxe nenhum registro no período). Período: 05/12 a 08/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Música e volume de leite materno em mães de bebês na UTI neonatal: revisão sistemática e meta-análise",
+          "estudo": "6 estudos",
+          "participantes": "459 participantes",
+          "texto": "Os autores buscaram em sete bases (2006 a fevereiro de 2026) ensaios clínicos sobre o efeito da música no volume de leite extraído por mães de recém-nascidos internados em UTI neonatal, com registro no PROSPERO, avaliação de risco de viés pelo RoB 2 e certeza da evidência pelo GRADE. Na combinação de seis estudos, a intervenção musical aumentou de forma significativa o volume de leite em relação ao controle (diferença média padronizada de 1,02; IC 95% 0,42–1,6). Os autores destacam que a dose, o tipo de música e as cointervenções parecem influenciar o efeito e explicam parte da heterogeneidade entre os estudos. Para a prática, apoia a inclusão de música, uma intervenção segura e barata, nos programas de apoio à lactação da UTI neonatal, e reforça a necessidade de protocolos padronizados.",
+          "artigo_id": "10-1186-s12884-026-09970-w"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Terapias integrativas para sintomas da demência na perspectiva dos cuidados paliativos: revisão narrativa de revisões sistemáticas e meta-análises",
+          "texto": "A revisão reuniu revisões sistemáticas e meta-análises publicadas entre 2015 e junho de 2026 sobre terapias integrativas para os sintomas comportamentais e psicológicos da demência. A musicoterapia apareceu com evidência de certeza moderada para melhora da depressão, mas não para a agitação, e foi, ao lado da estimulação cognitiva, a única modalidade a atingir certeza moderada ou maior no GRADE. Em geral, os efeitos se limitaram ao período de tratamento e foram mais robustos nas fases iniciais da doença, com bom perfil de segurança. Para a prática, ajuda a dimensionar expectativas: a musicoterapia tem respaldo para sintomas depressivos na demência, enquanto para agitação a evidência é mais fraca, e faltam estudos em hospices e cuidados paliativos.",
+          "artigo_id": "10-21037-apm-2026-0069",
+          "estudo": "revisão narrativa de revisões sistemáticas"
+        },
+        {
+          "ordem": 3,
+          "titulo": "Reabilitação digital (eCALAP) e escuta musical na afasia: protocolo de estudo de caso único",
+          "texto": "Protocolo de dois estudos de caso único com múltiplas linhas de base (pelo menos 5 participantes cada) com pessoas com afasia pós-AVC. O primeiro testa um programa de terapia de linguagem personalizado por uma ferramenta digital; o segundo avalia o acréscimo de escuta musical passiva diária (pelo menos 1 hora por dia, por uma conta de Spotify dedicada) a esse programa. Ainda não há resultados: até fevereiro de 2026, 8 participantes foram incluídos e a coleta deve terminar em junho de 2027. Importa porque testa diretamente se a escuta musical acrescenta algo à terapia fonoaudiológica direcionada, uma pergunta ainda em aberto na reabilitação da afasia.",
+          "artigo_id": "10-2196-93248",
+          "estudo": "protocolo de estudo de caso único"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1186-s12884-026-09970-w",
+          "data": "2026-12-08",
+          "tema": "Neonatal e pediatria",
+          "titulo": "The effect of music on breast milk volume in mothers of neonates admitted to the neonatal intensive care unit: a systematic review and meta-analysis.",
+          "titulo_pt": "O efeito da música no volume de leite materno em mães de recém-nascidos internados na unidade de terapia intensiva neonatal: uma revisão sistemática e meta-análise.",
+          "autores": "Avestaeian et al.",
+          "revista": "BMC Pregnancy and Childbirth",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática e meta-análise",
+          "link": "https://doi.org/10.1186/s12884-026-09970-w",
+          "resumo": "Revisão sistemática registrada no PROSPERO, que incluiu seis ensaios clínicos (459 participantes) sobre intervenções musicais para mães de bebês em UTI neonatal. A música aumentou significativamente o volume de leite materno em comparação com o controle (DMP = 1,02; IC 95% 0,42–1,6; p < 0,001). Dose, tipo de música e cointervenções parecem modular o efeito, e os autores recomendam padronizar as intervenções em estudos futuros."
+        },
+        {
+          "id": "10-21037-apm-2026-0069",
+          "data": "2026-12-08",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Integrative therapies for symptom management in dementia from a palliative perspective: narrative review of systematic reviews and meta-analyses.",
+          "titulo_pt": "Terapias integrativas para o manejo de sintomas na demência na perspectiva paliativa: revisão narrativa de revisões sistemáticas e meta-análises.",
+          "autores": "Nixdorff et al.",
+          "revista": "Annals of Palliative Medicine",
+          "ano": "2026",
+          "tipo_estudo": "revisão narrativa de revisões sistemáticas",
+          "link": "https://doi.org/10.21037/apm-2026-0069",
+          "resumo": "Síntese de revisões sistemáticas e meta-análises sobre terapias integrativas (estimulação cognitiva, musicoterapia, luz, terapias mente-corpo, massagem, aromaterapia, acupuntura, fitoterápicos e canabinoides) para sintomas da demência. A musicoterapia teve evidência de certeza moderada para depressão, mas não para agitação; só ela e a estimulação cognitiva alcançaram certeza moderada ou maior no GRADE. Os benefícios em geral duraram apenas o período de tratamento e foram maiores nas fases iniciais da doença."
+        },
+        {
+          "id": "10-2196-93248",
+          "data": "2026-12-08",
+          "tema": "Neurologia e reabilitação",
+          "titulo": "Digital Rehabilitation (eCALAP) and Music Listening for Aphasia: Protocol for a Single-Case Experimental Design Study.",
+          "titulo_pt": "Reabilitação digital (eCALAP) e escuta musical para a afasia: protocolo de um estudo com delineamento experimental de caso único.",
+          "autores": "Jubin et al.",
+          "revista": "JMIR Research Protocols",
+          "ano": "2026",
+          "tipo_estudo": "protocolo de estudo de caso único",
+          "link": "https://doi.org/10.2196/93248",
+          "resumo": "Protocolo de dois estudos de caso único com pessoas com afasia pós-AVC: um testa a terapia de linguagem personalizada pela ferramenta digital eCALAP, e o outro avalia o acréscimo de escuta musical passiva diária (pelo menos 1 hora por dia) durante 10 sessões em 3 semanas. Os desfechos são nomeação de figuras, compreensão de frases e repetição, além da generalização para o discurso narrativo. Ainda não há resultados; a coleta deve terminar em junho de 2027."
+        }
+      ]
+    },
     {
       "data": "2026-12-07",
       "intro": "2 artigos novos, ambos do PubMed (a Europe PMC respondeu, mas não trouxe nenhum registro novo no período). Período: 04/12 a 07/12/2026.",
