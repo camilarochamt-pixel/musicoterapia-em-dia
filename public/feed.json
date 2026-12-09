@@ -1,6 +1,56 @@
 {
-  "atualizado_em": "2026-12-08T12:58:55.257Z",
+  "atualizado_em": "2026-12-09T13:32:53.258Z",
   "dias": [
+    {
+      "data": "2026-12-09",
+      "intro": "2 artigos novos, ambos do PubMed (a Europe PMC respondeu, mas o único registro do período já tinha saído em resumo anterior). Período: 06/12 a 09/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Intervenção com música e ritmo na comunicação social de crianças com transtorno do espectro autista",
+          "estudo": "coorte retrospectiva",
+          "participantes": "64 após pareamento",
+          "texto": "O estudo analisou prontuários de 117 crianças com TEA de um centro de reabilitação e, após pareamento por escore de propensão, comparou 32 que receberam um protocolo de música e ritmo (12 semanas, 3 vezes por semana, 40 minutos, em três etapas: ritmo básico, interação em dupla e colaboração em grupo) somado à reabilitação de rotina com 32 que receberam só a reabilitação. O grupo com música e ritmo teve maior melhora nos sintomas de comunicação social medidos pelo SCQ (g de Hedges = 0,75), além de ganhos em iniciativa social e regulação emocional, mantidos um mês depois. A análise de mediação sugere que parte do efeito passa pela cadeia \"iniciativa social → regulação emocional\". Para a prática, oferece um protocolo estruturado e manualizado, com fidelidade avaliada, que pode servir de referência; mas, por ser retrospectivo e não randomizado, não permite afirmar causalidade, como os próprios autores ressaltam.",
+          "artigo_id": "10-3389-fpubh-2026-1951286"
+        },
+        {
+          "ordem": 2,
+          "titulo": "\"Isso me abriu para as possibilidades\": experiências de participantes de um programa musical para jovens em situação de vulnerabilidade no sudeste de Londres",
+          "texto": "Estudo qualitativo com entrevistas de seis participantes do programa Alchemy, que combina formação musical criativa e profissional com mentoria e apoio prático para jovens de grupos sub-representados. A análise temática reflexiva identificou dois temas: aprendizado de habilidades e desenvolvimento profissional (habilidades musicais, comunicação, apoio à carreira) e desenvolvimento pessoal (confiança, autoaceitação, válvula de escape emocional e senso de pertencimento). A amostra é pequena e o programa não é musicoterapia clínica, mas o trabalho ajuda a pensar o desenho de intervenções musicais comunitárias voltadas ao bem-estar e à saúde mental de adolescentes.",
+          "artigo_id": "10-3389-fpsyg-2026-1963959",
+          "estudo": "estudo qualitativo (entrevistas, análise temática reflexiva)"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-3389-fpubh-2026-1951286",
+          "data": "2026-12-09",
+          "tema": "Autismo e desenvolvimento",
+          "titulo": "Effects of music and rhythm intervention on social communication ability in children with autism spectrum disorder.",
+          "titulo_pt": "Efeitos de uma intervenção com música e ritmo na capacidade de comunicação social de crianças com transtorno do espectro autista.",
+          "autores": "Zhang et al.",
+          "revista": "Frontiers in Public Health",
+          "ano": "2026",
+          "tipo_estudo": "coorte retrospectiva com pareamento por escore de propensão",
+          "link": "https://doi.org/10.3389/fpubh.2026.1951286",
+          "resumo": "Comparação de 32 crianças com TEA que receberam 12 semanas de intervenção com música e ritmo mais reabilitação de rotina com 32 controles pareados que receberam só a reabilitação. O grupo de música e ritmo melhorou mais na comunicação social (SCQ; g = 0,75; p < 0,001), na iniciativa social e na regulação emocional, sem perda no seguimento de um mês. O desenho retrospectivo impede conclusões causais, e maturação natural e maior atenção dos adultos não podem ser descartadas."
+        },
+        {
+          "id": "10-3389-fpsyg-2026-1963959",
+          "data": "2026-12-09",
+          "tema": "Saúde mental",
+          "titulo": "\"It opened me up to the possibilities\": understanding participants' experiences of a music-based programme for underserved young people in South-East London.",
+          "titulo_pt": "\"Isso me abriu para as possibilidades\": compreendendo as experiências de participantes de um programa musical para jovens em situação de vulnerabilidade no sudeste de Londres.",
+          "autores": "Cadell et al.",
+          "revista": "Frontiers in Psychology",
+          "ano": "2026",
+          "tipo_estudo": "estudo qualitativo (entrevistas, análise temática reflexiva)",
+          "link": "https://doi.org/10.3389/fpsyg.2026.1963959",
+          "resumo": "Entrevistas com seis jovens participantes do programa Alchemy, que oferece formação musical e mentoria. Os relatos apontaram ganhos em habilidades musicais, comunicação e carreira, além de mais confiança, autoaceitação, expressão emocional e senso de pertencimento. Os autores concluem que o fazer musical estruturado aliado à mentoria pode apoiar o desenvolvimento pessoal e profissional de jovens."
+        }
+      ]
+    },
     {
       "data": "2026-12-08",
       "intro": "3 artigos novos, todos do PubMed (a Europe PMC respondeu, mas não trouxe nenhum registro no período). Período: 05/12 a 08/12/2026.",
