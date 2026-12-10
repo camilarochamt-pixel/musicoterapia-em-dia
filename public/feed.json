@@ -1,6 +1,55 @@
 {
-  "atualizado_em": "2026-12-09T13:32:53.258Z",
+  "atualizado_em": "2026-12-10T16:37:50.093Z",
   "dias": [
+    {
+      "data": "2026-12-10",
+      "intro": "2 artigos novos: 1 do PubMed e 1 da Europe PMC (localizado também no PubMed para obter DOI e resumo). Período: 07/12 a 10/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Efeitos de intervenções musicais no controle da asma e na função pulmonar: revisão sistemática e meta-análise (9 ECRs, 729 participantes)",
+          "texto": "A revisão reuniu nove ensaios clínicos randomizados com crianças e adultos com asma, com intervenções variadas: escuta musical, canto ou karaokê, prática instrumental, respiração ou relaxamento guiados por música e musicoterapia profissional. A meta-análise de controle da asma (4 estudos, 195 participantes) favoreceu a música (DMP = 1,42), mas o resultado perdeu significância em análises de sensibilidade mais conservadoras (HKSJ), e não houve diferença clara em VEF1, VEF1/CVF e PFE. A certeza da evidência foi muito baixa a baixa (GRADE). Para a prática clínica, o recado é de cautela: a música pode ser um complemento seguro, mas ainda não há evidência de benefício clinicamente relevante na asma, e ela não substitui o tratamento recomendado.",
+          "artigo_id": "10-3389-fmed-2026-1995527",
+          "estudo": "revisão sistemática e meta-análise de ECRs"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Encefalite autoimune anti-IgLON5 com movimentos hipercinéticos: melhora com amantadina e terapia recreativa",
+          "estudo": "relato de caso",
+          "texto": "Os autores descrevem um homem de 75 anos com encefalite anti-IgLON5, espasmos generalizados e movimentos coreiformes que diminuíam enquanto ele tocava violão e durante as atividades de reabilitação. A amantadina reduziu em cerca de 80% a intensidade e a frequência dos espasmos e, combinada à terapia recreativa/musicoterapia, melhorou bastante a qualidade de vida e a participação na reabilitação. É um caso único e não permite separar o efeito da música do efeito do medicamento, mas reforça observações em Parkinson, Huntington e AVC de que a atividade musical pode suprimir movimentos anormais, um ponto útil para musicoterapeutas que atuam em reabilitação neurológica.",
+          "artigo_id": "10-12786-bn-2026-19-e24"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-3389-fmed-2026-1995527",
+          "data": "2026-12-10",
+          "tema": "Doenças respiratórias",
+          "titulo": "Effects of music interventions on asthma control and pulmonary function in patients with asthma: a systematic review and meta-analysis.",
+          "titulo_pt": "Efeitos de intervenções musicais no controle da asma e na função pulmonar de pacientes com asma: revisão sistemática e meta-análise.",
+          "autores": "Xu et al.",
+          "revista": "Frontiers in Medicine",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática e meta-análise de ECRs",
+          "link": "https://doi.org/10.3389/fmed.2026.1995527",
+          "resumo": "Nove ECRs (729 participantes) com intervenções musicais receptivas e ativas em asma. O controle da asma pareceu melhorar com a música, mas o efeito foi instável nas análises de sensibilidade, e a função pulmonar (VEF1, VEF1/CVF, PFE) não mostrou diferenças claras. Com certeza de evidência muito baixa a baixa, os autores concluem que não é possível afirmar benefício clinicamente relevante e que faltam ensaios mais bem desenhados."
+        },
+        {
+          "id": "10-12786-bn-2026-19-e24",
+          "data": "2026-12-10",
+          "tema": "Neurologia/reabilitação",
+          "titulo": "IgLON5 Autoimmune Encephalitis Presenting With Hyperkinetic Movements: Improvement With Amantadine and Recreational Therapy.",
+          "titulo_pt": "Encefalite autoimune anti-IgLON5 com movimentos hipercinéticos: melhora com amantadina e terapia recreativa.",
+          "autores": "Alahdadi et al.",
+          "revista": "Brain & NeuroRehabilitation",
+          "ano": "2026",
+          "tipo_estudo": "relato de caso",
+          "link": "https://doi.org/10.12786/bn.2026.19.e24",
+          "resumo": "Paciente de 75 anos com encefalite anti-IgLON5 e movimentos coreiformes que se atenuavam ao tocar violão. A amantadina reduziu os espasmos em cerca de 80% e, associada à terapia recreativa/musicoterapia, melhorou a qualidade de vida e a adesão à reabilitação. Os autores destacam a importância de estratégias multidisciplinares de reabilitação em doenças neuroimunológicas raras."
+        }
+      ]
+    },
     {
       "data": "2026-12-09",
       "intro": "2 artigos novos, ambos do PubMed (a Europe PMC respondeu, mas o único registro do período já tinha saído em resumo anterior). Período: 06/12 a 09/12/2026.",
