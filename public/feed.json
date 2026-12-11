@@ -1,6 +1,35 @@
 {
-  "atualizado_em": "2026-12-10T16:37:50.093Z",
+  "atualizado_em": "2026-12-11T11:58:57.721Z",
   "dias": [
+    {
+      "data": "2026-12-11",
+      "intro": "1 artigo novo: 1 do PubMed (nenhum novo na Europe PMC). Período: 08/12 a 11/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Efeito da música intraoperatória na concentração de amilase salivar e em desfechos perioperatórios de crianças submetidas a cirurgias eletivas (ECR, 40 crianças)",
+          "texto": "Ensaio clínico randomizado, unicêntrico e com avaliador cego, em que 40 crianças de 3 a 14 anos operadas sob anestesia geral ouviram durante a cirurgia um raga indiano (Gorakh Kalyan, a 45 dB) ou ficaram sem música. O desfecho principal, a variação da alfa-amilase salivar (marcador de ativação simpática), não diferiu de forma significativa entre os grupos (p = 0,060). Em análises exploratórias, menos crianças do grupo música precisaram de opioide de resgate durante a cirurgia (7/20 vs. 13/18) e de analgesia no pós-operatório (5/20 vs. 11/18), e a frequência cardíaca máxima foi menor; os escores de dor não diferiram. Para a prática, o estudo é pequeno e os autores tratam o resultado como incerto, não como ausência de efeito: a possível redução no uso de analgésicos é uma hipótese promissora para a música em anestesia pediátrica, mas ainda precisa ser confirmada.",
+          "artigo_id": "10-1002-pan-70371",
+          "estudo": "ensaio clínico randomizado"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1002-pan-70371",
+          "data": "2026-12-11",
+          "tema": "Neonatal e pediatria",
+          "titulo": "Effect of Intraoperative Music Intervention on Salivary Amylase Concentration and Perioperative Characteristics in Children Undergoing Elective Surgeries.",
+          "titulo_pt": "Efeito da intervenção musical intraoperatória na concentração de amilase salivar e nas características perioperatórias de crianças submetidas a cirurgias eletivas.",
+          "autores": "Jyanni et al.",
+          "revista": "Paediatric Anaesthesia",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1002/pan.70371",
+          "resumo": "ECR com 40 crianças (3 a 14 anos) sob anestesia geral, com e sem música intraoperatória (raga Gorakh Kalyan). A variação da amilase salivar não diferiu significativamente entre os grupos. Em análises exploratórias, o grupo música usou menos opioide de resgate e menos analgesia pós-operatória e teve frequência cardíaca máxima menor, achados que os autores consideram geradores de hipóteses."
+        }
+      ]
+    },
     {
       "data": "2026-12-10",
       "intro": "2 artigos novos: 1 do PubMed e 1 da Europe PMC (localizado também no PubMed para obter DOI e resumo). Período: 07/12 a 10/12/2026.",
