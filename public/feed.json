@@ -1,6 +1,35 @@
 {
-  "atualizado_em": "2026-12-11T11:58:57.721Z",
+  "atualizado_em": "2026-12-12T11:37:20.332Z",
   "dias": [
+    {
+      "data": "2026-12-12",
+      "intro": "1 artigo novo: 1 do PubMed (nenhum novo na Europe PMC). Período: 09/12 a 12/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Efeito da música na frequência cardíaca e na pressão arterial de adultos: revisão sistemática e meta-análise multinível de ensaios clínicos",
+          "texto": "Revisão sistemática com meta-análise multinível de ensaios clínicos (busca no MEDLINE, EMBASE e PsycINFO até 1º/11/2026) sobre o efeito da música na frequência cardíaca (FC) e na pressão arterial (PA) de adultos sem condição clínica, separando estudos de grupos paralelos e intragrupo e intervenções agudas e crônicas. Nos estudos com grupos paralelos, não houve diferença significativa entre música e controle para FC, PA sistólica ou diastólica, nem após exposição aguda nem após intervenções prolongadas; só em análises de sensibilidade exploratórias a PA sistólica ficou menor no grupo música (cerca de −6 a −9 mmHg), e os estudos intragrupo mostraram redução pequena da PA sistólica após exposição aguda (−1,8 mmHg). Os autores concluem que a evidência atual dá pouco suporte à música como intervenção não farmacológica para FC ou PA em adultos saudáveis. Para a prática, o estudo é um alerta contra prometer efeitos cardiovasculares da escuta musical em população não clínica e reforça a necessidade de ensaios maiores, com intervenções mais bem descritas e controles adequados.",
+          "artigo_id": "10-1016-j-ctim-2026-103514",
+          "estudo": "revisão sistemática e meta-análise"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1016-j-ctim-2026-103514",
+          "data": "2026-12-12",
+          "tema": "Cardiologia",
+          "titulo": "The Effect of Music on Heart Rate and Blood Pressure in Adults: A Systematic Review and Multilevel Meta-Analysis of Clinical Trials.",
+          "titulo_pt": "Efeito da música na frequência cardíaca e na pressão arterial em adultos: revisão sistemática e meta-análise multinível de ensaios clínicos.",
+          "autores": "Hu et al.",
+          "revista": "Complementary Therapies in Medicine",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática e meta-análise",
+          "link": "https://doi.org/10.1016/j.ctim.2026.103514",
+          "resumo": "Meta-análise multinível de ensaios clínicos com adultos não clínicos, estratificada por desenho do estudo e duração da intervenção. Nos estudos com grupo controle, a música não alterou de forma significativa a FC nem a PA; reduções da PA sistólica apareceram apenas em análises de sensibilidade exploratórias e, de forma pequena, em estudos intragrupo após exposição aguda. Os autores consideram a evidência insuficiente para recomendar música com esse fim e pedem estudos maiores e mais rigorosos."
+        }
+      ]
+    },
     {
       "data": "2026-12-11",
       "intro": "1 artigo novo: 1 do PubMed (nenhum novo na Europe PMC). Período: 08/12 a 11/12/2026.",
