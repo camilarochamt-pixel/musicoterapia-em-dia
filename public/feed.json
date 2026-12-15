@@ -1,6 +1,35 @@
 {
-  "atualizado_em": "2026-12-14T11:28:51.719Z",
+  "atualizado_em": "2026-12-15T11:30:39.648Z",
   "dias": [
+    {
+      "data": "2026-12-15",
+      "intro": "1 artigo novo: 1 do PubMed (nenhum novo na Europe PMC). Período: 12/12 a 15/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Cuidados de enfermagem e medidas não farmacológicas para o manejo da dor no trabalho de parto: experiências de mulheres no pós-parto imediato",
+          "texto": "Estudo qualitativo com entrevistas semiestruturadas presenciais com 21 mulheres no pós-parto imediato, analisadas por análise de conteúdo indutiva (método de Mayring), sobre como elas perceberam as medidas não farmacológicas para aliviar a dor do parto e o cuidado de enfermagem envolvido. Caminhar, massagem, musicoterapia e aromaterapia foram as medidas mais valorizadas e mais aceitas, e a presença de um familiar escolhido pela parturiente foi decisiva para o bem-estar. As participantes relataram benefícios para si e para o recém-nascido, como recuperação, vínculo precoce e início precoce da amamentação, e as primíparas destacaram a possibilidade de escolher as técnicas. Para a prática, o estudo reforça a boa aceitação da música como recurso no parto e a importância de oferecê-la como escolha da mulher, dentro de um cuidado de enfermagem informativo; por ser qualitativo e pequeno, não mede o efeito da música sobre a dor.",
+          "artigo_id": "10-1016-j-enfcle-2026-502525",
+          "estudo": "estudo qualitativo"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1016-j-enfcle-2026-502525",
+          "data": "2026-12-15",
+          "tema": "Obstetrícia e saúde da mulher",
+          "titulo": "Nursing care and non-pharmacological measures for pain management during labour: experiences of women in the immediate postpartum period.",
+          "titulo_pt": "Cuidados de enfermagem e medidas não farmacológicas para o manejo da dor no trabalho de parto: experiências de mulheres no pós-parto imediato.",
+          "autores": "González-Arrobo et al.",
+          "revista": "Enfermería Clínica (English Edition)",
+          "ano": "2026",
+          "tipo_estudo": "estudo qualitativo",
+          "link": "https://doi.org/10.1016/j.enfcle.2026.502525",
+          "resumo": "Entrevistas com 21 puérperas no Equador sobre a experiência com medidas não farmacológicas para a dor do parto e o cuidado de enfermagem associado. Caminhar, massagem, musicoterapia e aromaterapia foram as medidas mais bem avaliadas, junto com a presença de um acompanhante escolhido pela mulher. As participantes perceberam benefícios para a recuperação, o vínculo precoce com o bebê e o início da amamentação."
+        }
+      ]
+    },
     {
       "data": "2026-12-14",
       "intro": "0 artigos novos: nenhuma publicação nova no PubMed nem na Europe PMC. Período: 11/12 a 14/12/2026.",
