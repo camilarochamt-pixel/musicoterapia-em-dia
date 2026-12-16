@@ -1,6 +1,114 @@
 {
-  "atualizado_em": "2026-12-15T11:30:39.648Z",
+  "atualizado_em": "2026-12-16T12:43:25.333Z",
   "dias": [
+    {
+      "data": "2026-12-16",
+      "intro": "6 artigos novos: 6 do PubMed (os 4 registros da Europe PMC eram repetidos do PubMed, já vistos ou fora do tema). Período: 13/12 a 16/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Efeitos da musicoterapia sobre desfechos clínicos e psicossociais nos transtornos do espectro da esquizofrenia: revisão sistemática e meta-análise",
+          "texto": "Revisão sistemática com meta-análise (PubMed, Web of Science, Cochrane e Scopus) que incluiu 36 estudos, 30 deles em pelo menos uma meta-análise, sobre musicoterapia e intervenções musicais em pessoas com esquizofrenia e transtornos do espectro psicótico. A música como complemento ao tratamento padrão melhorou de forma significativa os sintomas negativos (SMD = 0,66) e positivos (SMD = 0,41); efeitos favoráveis sobre funcionamento social, depressão, atenção e qualidade de vida apareceram em análises exploratórias, com certeza baixa a muito baixa. Não houve efeito significativo sobre ansiedade/estresse, alucinações e memória. Para a prática, reforça a musicoterapia como recurso adjuvante sobretudo para sintomas negativos, um alvo difícil de tratar com medicação, mas pede cautela com os demais desfechos.",
+          "artigo_id": "10-3389-fnhum-2026-1924649",
+          "estudo": "revisão sistemática e meta-análise"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Musicoterapia combinada ao treino respiratório Liuzijue no perioperatório de câncer de pulmão: ensaio clínico randomizado",
+          "texto": "Ensaio randomizado com 147 pacientes submetidos a ressecção pulmonar por toracoscopia, divididos entre cuidado de rotina, treino respiratório Liuzijue isolado e treino Liuzijue sincronizado com musicoterapia. Os dois grupos de intervenção atenuaram a queda da capacidade vital forçada e reduziram o risco de atelectasia, mas só o grupo com música teve menor risco global de complicações pulmonares, recuperação mais rápida de SpO₂ e da distância caminhada, menos dor no 2º e 3º dias e mais alívio de ansiedade e depressão. O tempo de internação não mudou (mediana de 4 dias nos três grupos). O estudo sugere que a música acrescenta benefício analgésico e emocional ao treino respiratório e pode entrar como complemento não farmacológico em protocolos de recuperação acelerada (ERAS).",
+          "artigo_id": "10-1016-j-ctim-2026-103522",
+          "estudo": "ensaio clínico randomizado"
+        },
+        {
+          "ordem": 3,
+          "titulo": "Eficácia da musicoterapia dos cinco elementos em pacientes com doença pulmonar obstrutiva crônica: revisão sistemática e meta-análise",
+          "texto": "Meta-análise de 12 ensaios randomizados (907 pacientes com DPOC) sobre a musicoterapia dos cinco elementos, abordagem baseada na medicina tradicional chinesa. A intervenção melhorou dispneia, qualidade de vida, ansiedade, depressão e qualidade do sono, mas não a função pulmonar (VEF₁), e o ganho na caminhada de 6 minutos ficou abaixo da diferença clinicamente importante. A qualidade metodológica dos estudos foi em geral baixa e a certeza da evidência, baixa ou muito baixa. Para a clínica, indica a música como possível apoio para sintomas emocionais, sono e falta de ar na DPOC, não como forma de melhorar a função pulmonar.",
+          "artigo_id": "10-1016-j-ctim-2026-103519",
+          "estudo": "revisão sistemática e meta-análise"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-3389-fnhum-2026-1924649",
+          "data": "2026-12-16",
+          "tema": "Saúde mental",
+          "titulo": "Effects of music therapy on clinical and psychosocial outcomes in schizophrenia-spectrum disorders: a systematic review and meta-analysis.",
+          "titulo_pt": "Efeitos da musicoterapia sobre desfechos clínicos e psicossociais nos transtornos do espectro da esquizofrenia: revisão sistemática e meta-análise.",
+          "autores": "Chen et al.",
+          "revista": "Frontiers in Human Neuroscience",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática e meta-análise",
+          "link": "https://doi.org/10.3389/fnhum.2026.1924649",
+          "resumo": "Revisão de 36 estudos (30 meta-analisados) sobre musicoterapia e intervenções musicais na esquizofrenia. Houve melhora significativa dos sintomas negativos e positivos; possíveis benefícios sobre funcionamento social, depressão, atenção e qualidade de vida têm certeza baixa a muito baixa. Ansiedade/estresse, alucinações e memória não mudaram de forma significativa."
+        },
+        {
+          "id": "10-3389-fpsyt-2026-1968817",
+          "data": "2026-12-16",
+          "tema": "Saúde mental",
+          "titulo": "Group music therapy for depression and emotion regulation difficulties among incarcerated women: a quasi-experimental study with short-term follow-up.",
+          "titulo_pt": "Musicoterapia em grupo para depressão e dificuldades de regulação emocional em mulheres privadas de liberdade: estudo quase-experimental com seguimento de curto prazo.",
+          "autores": "Zhang et al.",
+          "revista": "Frontiers in Psychiatry",
+          "ano": "2026",
+          "tipo_estudo": "estudo quase-experimental",
+          "link": "https://doi.org/10.3389/fpsyt.2026.1968817",
+          "resumo": "Programa de 8 sessões de musicoterapia em grupo com 30 mulheres presas na China (17 na intervenção, 13 controles). Na análise principal, o grupo de intervenção teve menos dificuldades de regulação emocional que o controle, mas a diferença nos sintomas depressivos não foi significativa, nem nas subescalas da DASS-21. Os autores tratam os achados como preliminares e pedem ensaios randomizados maiores."
+        },
+        {
+          "id": "10-1016-j-ctim-2026-103522",
+          "data": "2026-12-16",
+          "tema": "Doenças respiratórias e cirurgia",
+          "titulo": "Effects of Music Therapy Combined with Liuzijue Breathing Training on Perioperative Patients with Lung Cancer: A Randomized Controlled Trial.",
+          "titulo_pt": "Efeitos da musicoterapia combinada ao treino respiratório Liuzijue em pacientes perioperatórios com câncer de pulmão: ensaio clínico randomizado.",
+          "autores": "Liu et al.",
+          "revista": "Complementary Therapies in Medicine",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1016/j.ctim.2026.103522",
+          "resumo": "Ensaio com 147 pacientes em ressecção pulmonar por toracoscopia, comparando cuidado de rotina, treino Liuzijue e treino Liuzijue com musicoterapia sincronizada. O treino respiratório preservou a função pulmonar e reduziu a atelectasia; somar a música trouxe menor risco de complicações pulmonares, menos dor nos dias 2 e 3 e mais alívio de ansiedade e depressão. A internação não diminuiu."
+        },
+        {
+          "id": "10-1016-j-ctim-2026-103519",
+          "data": "2026-12-16",
+          "tema": "Doenças respiratórias e cirurgia",
+          "titulo": "Efficacy of five-element music therapy for patients with chronic obstructive pulmonary disease: A Systematic Review and Meta-Analysis.",
+          "titulo_pt": "Eficácia da musicoterapia dos cinco elementos em pacientes com doença pulmonar obstrutiva crônica: revisão sistemática e meta-análise.",
+          "autores": "Liu et al.",
+          "revista": "Complementary Therapies in Medicine",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática e meta-análise",
+          "link": "https://doi.org/10.1016/j.ctim.2026.103519",
+          "resumo": "Meta-análise de 12 ensaios randomizados com 907 pacientes com DPOC. A musicoterapia dos cinco elementos melhorou dispneia, qualidade de vida, ansiedade, depressão e sono, sem efeito significativo sobre o VEF₁; o efeito sobre a CVF dependia de um único estudo. A certeza da evidência foi baixa ou muito baixa."
+        },
+        {
+          "id": "10-21037-apm-2026-0088",
+          "data": "2026-12-16",
+          "tema": "Dor e cuidados paliativos",
+          "titulo": "Virtual reality and music for tension-type headache: promising signal or confounded effect?",
+          "titulo_pt": "Realidade virtual e música para cefaleia tensional: sinal promissor ou efeito confundido?",
+          "autores": "Saliba",
+          "revista": "Annals of Palliative Medicine",
+          "ano": "2026",
+          "tipo_estudo": "comentário",
+          "link": "https://doi.org/10.21037/apm-2026-0088",
+          "resumo": "O registro no PubMed não tem resumo. Pelo título, é um comentário crítico sobre um estudo que usou realidade virtual com música para cefaleia do tipo tensional, discutindo se o efeito observado é real ou fruto de fatores de confusão."
+        },
+        {
+          "id": "10-1016-j-joim-2026-12-003",
+          "data": "2026-12-16",
+          "tema": "Outros",
+          "titulo": "Shanghai expert consensus on standardization research and disciplinary development in music therapy.",
+          "titulo_pt": "Consenso de especialistas de Xangai sobre pesquisa de padronização e desenvolvimento disciplinar da musicoterapia.",
+          "autores": "Xu et al.",
+          "revista": "Journal of Integrative Medicine",
+          "ano": "2026",
+          "tipo_estudo": "consenso de especialistas",
+          "link": "https://doi.org/10.1016/j.joim.2026.12.003",
+          "resumo": "Consenso que propõe recomendações para o desenvolvimento da musicoterapia na China em cinco eixos: limites regulatórios e padrões de prática clínica; certificação e carreira profissional; formação interdisciplinar e cooperação internacional; avaliação econômica e mecanismos de remuneração; e um modelo técnico padronizado e digital que integre a musicoterapia moderna à medicina tradicional chinesa. Destaca segurança, rastreabilidade e responsabilidades claras em ambientes médicos e não médicos."
+        }
+      ]
+    },
     {
       "data": "2026-12-15",
       "intro": "1 artigo novo: 1 do PubMed (nenhum novo na Europe PMC). Período: 12/12 a 15/12/2026.",
