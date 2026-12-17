@@ -1,6 +1,101 @@
 {
-  "atualizado_em": "2026-12-16T12:43:25.333Z",
+  "atualizado_em": "2026-12-17T11:22:07.260Z",
   "dias": [
+    {
+      "data": "2026-12-17",
+      "intro": "5 artigos novos: 4 do PubMed e 1 da Europe PMC (os demais registros eram repetidos, já vistos ou fora do tema). Período: 14/12 a 17/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Terapia guiada por música versus treino de equilíbrio convencional: uma nova abordagem para prevenção de quedas em idosos",
+          "texto": "Ensaio clínico randomizado com 30 idosos saudáveis (acima de 60 anos) que comparou musicoterapia integrada a exercícios de movimento de Laban com o treino de equilíbrio convencional, em sessões diárias de 20 minutos por duas semanas. Os dois grupos melhoraram o equilíbrio, mas o grupo com música teve ganhos maiores na Escala de Tinetti e no Teste de Alcance Funcional, com tamanhos de efeito moderados (d de Cohen de 0,55 e 0,48). A amostra é pequena e o seguimento curto, e os próprios autores pedem ensaios maiores e mais longos. Para a prática, sustenta o uso de movimento guiado por música como alternativa motivadora e culturalmente adaptável em programas de prevenção de quedas.",
+          "artigo_id": "10-1016-j-jbmt-2026-06-027",
+          "estudo": "ensaio clínico randomizado"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Impacto de 4 semanas de caminhada nórdica intervalada, exergame em realidade virtual e reabilitação com música sobre VFC, eletro-ecocardiografia e tolerância ao exercício em pacientes com dependência de internet e insuficiência cardíaca com fração de ejeção reduzida: ensaio clínico randomizado prospectivo",
+          "texto": "Ensaio randomizado com 48 idosos com insuficiência cardíaca com fração de ejeção reduzida, sobrepeso e dependência de internet, divididos em reabilitação cardiovascular por caminhada nórdica, por exergame em realidade virtual, por musicoterapia ou controle sem intervenção, 5 vezes por semana durante 4 semanas. As reabilitações com exergame e com caminhada nórdica melhoraram o desempenho miocárdico e a tolerância ao exercício em relação ao controle e ao grupo de musicoterapia, sem diferença entre si. A musicoterapia não mostrou o mesmo benefício nesses desfechos cardiovasculares. É um resultado negativo útil: indica que, quando o alvo é a capacidade física e cardíaca, a música sozinha não substitui o exercício estruturado.",
+          "artigo_id": "10-1155-cdr-7639944",
+          "estudo": "ensaio clínico randomizado"
+        },
+        {
+          "ordem": 3,
+          "titulo": "Intervenções musicais para enxaqueca: protocolo de estudo piloto de viabilidade com métodos mistos, informado por revisão de escopo",
+          "texto": "O artigo reúne uma revisão de escopo sobre intervenções musicais para adultos com cefaleia e o protocolo do estudo IMAGINE, que testa música e imaginação guiada (MI) por telessaúde, conduzidas por musicoterapeuta, em 20 veteranos dos EUA com enxaqueca (até 8 sessões individuais semanais). A revisão encontrou só 4 estudos, com sinais de benefício mas evidência de baixa qualidade. A coleta de dados já terminou, e os resultados de viabilidade, aceitabilidade e mudanças exploratórias na frequência de cefaleia ainda serão publicados. Importa por apontar a lacuna de pesquisa em enxaqueca e por testar um formato remoto de atendimento em musicoterapia.",
+          "artigo_id": "10-2196-91286",
+          "estudo": "revisão de escopo e protocolo de estudo piloto"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1016-j-jbmt-2026-06-027",
+          "data": "2026-12-17",
+          "tema": "Demência e envelhecimento",
+          "titulo": "MUSIC-GUIDED therapy versus conventional balance TRAINING: A novel approach to fall prevention in older adults.",
+          "titulo_pt": "Terapia guiada por música versus treino de equilíbrio convencional: uma nova abordagem para prevenção de quedas em idosos.",
+          "autores": "Naik et al.",
+          "revista": "Journal of Bodywork and Movement Therapies",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1016/j.jbmt.2026.06.027",
+          "resumo": "Trinta idosos saudáveis foram randomizados para musicoterapia com exercícios de Laban ou treino de equilíbrio convencional, 20 minutos por dia durante duas semanas. Ambos os grupos melhoraram, mas o grupo com música teve resultados superiores na Escala de Tinetti e no Teste de Alcance Funcional, com efeito moderado. Os autores pedem ensaios maiores e de longo prazo."
+        },
+        {
+          "id": "10-2196-91286",
+          "data": "2026-12-17",
+          "tema": "Dor e cuidados paliativos",
+          "titulo": "Music Interventions for Migraine: Protocol for a Scoping Review-Informed Mixed Methods Pilot Feasibility Study.",
+          "titulo_pt": "Intervenções musicais para enxaqueca: protocolo de estudo piloto de viabilidade com métodos mistos, informado por revisão de escopo.",
+          "autores": "Story et al.",
+          "revista": "JMIR Research Protocols",
+          "ano": "2026",
+          "tipo_estudo": "revisão de escopo e protocolo de estudo piloto",
+          "link": "https://doi.org/10.2196/91286",
+          "resumo": "A revisão de escopo encontrou apenas 4 estudos sobre música em adultos com cefaleia, com possíveis benefícios mas evidência de baixa qualidade. O protocolo descreve o estudo IMAGINE: até 8 sessões semanais de música e imaginação guiada por telessaúde para 20 veteranos com enxaqueca, avaliando viabilidade, aceitabilidade e mudanças exploratórias na frequência de cefaleia. Os dados já foram coletados e estão em análise."
+        },
+        {
+          "id": "10-1155-cdr-7639944",
+          "data": "2026-12-17",
+          "tema": "Reabilitação cardiovascular e exercício",
+          "titulo": "The Impact of 4 Weeks of the Interval Nordic Walking, Virtual Reality Exergame and Music Rehabilitation on HRV, Electro-Echocardiography and Exercise Tolerance Capacity Among Internet Addiction Patients With CHFrEF: A Prospective Randomized Controlled Trial.",
+          "titulo_pt": "Impacto de 4 semanas de caminhada nórdica intervalada, exergame em realidade virtual e reabilitação com música sobre VFC, eletro-ecocardiografia e tolerância ao exercício em pacientes com dependência de internet e insuficiência cardíaca com fração de ejeção reduzida: ensaio clínico randomizado prospectivo.",
+          "autores": "Makaremi et al.",
+          "revista": "Cardiovascular Therapeutics",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1155/cdr/7639944",
+          "resumo": "Quarenta e oito idosos com insuficiência cardíaca e dependência de internet foram randomizados para reabilitação por caminhada nórdica, exergame em realidade virtual, musicoterapia ou controle, durante 4 semanas. Exergame e caminhada nórdica melhoraram desempenho miocárdico e tolerância ao exercício em comparação ao controle e à musicoterapia, com efeitos semelhantes entre si. A reabilitação baseada em musicoterapia não teve o mesmo efeito nesses desfechos."
+        },
+        {
+          "id": "10-1016-j-jbmt-2026-08-030",
+          "data": "2026-12-17",
+          "tema": "Reabilitação cardiovascular e exercício",
+          "titulo": "Acute effect of music on walking capacity in individuals with peripheral arterial disease: a pilot study.",
+          "titulo_pt": "Efeito agudo da música sobre a capacidade de caminhada em pessoas com doença arterial periférica: estudo piloto.",
+          "autores": "Ferreira et al.",
+          "revista": "Journal of Bodywork and Movement Therapies",
+          "ano": "2026",
+          "tipo_estudo": "estudo piloto cruzado, simples-cego",
+          "link": "https://doi.org/10.1016/j.jbmt.2026.08.030",
+          "resumo": "Treze adultos com doença arterial periférica fizeram teste em esteira com e sem música, em ordem aleatória. Com música, a distância caminhada foi 31% maior, mas sem diferença estatística, e a percepção de esforço final foi maior. Músicas de andamento médio pareceram mais promissoras que as rápidas, sugerindo um caminho para ensaios futuros."
+        },
+        {
+          "id": "10-1136-bmjopen-2026-120898",
+          "data": "2026-12-17",
+          "tema": "Outros",
+          "titulo": "Music-induced harm in healthcare settings: a systematic integrative review protocol.",
+          "titulo_pt": "Danos induzidos por música em contextos de saúde: protocolo de revisão integrativa sistemática.",
+          "autores": "Burns et al.",
+          "revista": "BMJ Open",
+          "ano": "2026",
+          "tipo_estudo": "protocolo de revisão integrativa sistemática",
+          "link": "https://doi.org/10.1136/bmjopen-2026-120898",
+          "resumo": "Protocolo (PROSPERO CRD420261360505) de uma revisão que vai mapear como os danos ou efeitos adversos associados à música em serviços de saúde são definidos, vividos e compreendidos. A busca cobrirá sete bases de dados, e a síntese usará análise temática reflexiva; a revisão está prevista para terminar em fevereiro de 2027. Ainda não há resultados."
+        }
+      ]
+    },
     {
       "data": "2026-12-16",
       "intro": "6 artigos novos: 6 do PubMed (os 4 registros da Europe PMC eram repetidos do PubMed, já vistos ou fora do tema). Período: 13/12 a 16/12/2026.",
