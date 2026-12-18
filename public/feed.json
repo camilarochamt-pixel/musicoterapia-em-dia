@@ -1,6 +1,55 @@
 {
-  "atualizado_em": "2026-12-17T11:22:07.260Z",
+  "atualizado_em": "2026-12-18T11:24:02.155Z",
   "dias": [
+    {
+      "data": "2026-12-18",
+      "intro": "2 artigos novos, ambos do PubMed (os registros da Europe PMC eram repetidos, já vistos ou fora do tema). Período: 15/12 a 18/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Efeito da música pré-procedimento sobre ansiedade, medo e dor em crianças submetidas a quimioterapia intratecal: ensaio clínico randomizado",
+          "texto": "Ensaio clínico randomizado com 50 crianças de 6 a 12 anos que iam receber quimioterapia intratecal, divididas entre um grupo que ouviu música antes do procedimento (n = 25) e um grupo controle (n = 25). Segundo as avaliações da criança, dos pais e da enfermagem, ansiedade e medo caíram significativamente após a música, e a dor avaliada pela enfermagem depois do procedimento foi menor no grupo com música. A ansiedade inicial continuou sendo o principal preditor da ansiedade final, o que sugere considerar o estado emocional prévio da criança ao planejar o suporte. Para a prática, reforça a música como recurso simples, não farmacológico e viável no preparo de crianças para procedimentos oncológicos dolorosos.",
+          "artigo_id": "10-1016-j-enfcle-2026-502653",
+          "estudo": "ensaio clínico randomizado"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Suplemento de resumos: manifestações clínicas",
+          "estudo": "protocolo de ensaio piloto com TIMP® na doença com corpos de Lewy",
+          "texto": "Resumo de congresso que apresenta o protocolo de um ensaio piloto randomizado de 6 semanas comparando a Therapeutic Instrumental Music Performance® (TIMP®), técnica da musicoterapia neurológica, em grupo (n = 15) com uma intervenção de relaxamento com sons da natureza sem ritmo (n = 15) em pessoas com doença com corpos de Lewy. A TIMP® inclui movimentos de membros inferiores e superiores ligados à marcha, como flexão de quadril, rotação de tronco e elevação rítmica dos pés, com faixas padronizadas da Academy of Neurologic Music Therapy. O foco é a viabilidade e a aceitabilidade; ainda não há resultados, e o recrutamento estava previsto para junho de 2026. Importa porque a doença com corpos de Lewy tem poucas opções de tratamento e alto risco de efeitos adversos com medicamentos, e o estudo prepara um ensaio multicêntrico maior.",
+          "artigo_id": "10-1002-alz71967-002156"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1016-j-enfcle-2026-502653",
+          "data": "2026-12-18",
+          "tema": "Neonatal e pediatria",
+          "titulo": "Effect of Pre-Procedural Music on Anxiety, Fear, and Pain in Children Undergoing Intrathecal Chemotherapy: A Randomized Controlled Trial",
+          "titulo_pt": "Efeito da música pré-procedimento sobre ansiedade, medo e dor em crianças submetidas a quimioterapia intratecal: ensaio clínico randomizado",
+          "autores": "Uzsen et al.",
+          "revista": "Enfermería Clínica",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1016/j.enfcle.2026.502653",
+          "resumo": "Cinquenta crianças de 6 a 12 anos foram randomizadas para ouvir música antes da quimioterapia intratecal ou para o cuidado habitual (registro NCT06424587). Ansiedade e medo diminuíram significativamente após a música, segundo crianças, pais e enfermagem, e a dor pós-procedimento avaliada pela enfermagem foi menor no grupo com música. Na regressão multivariada, a ansiedade inicial foi o preditor mais forte da ansiedade após a intervenção."
+        },
+        {
+          "id": "10-1002-alz71967-002156",
+          "data": "2026-12-18",
+          "tema": "Neurologia e reabilitação",
+          "titulo": "Abstract Supplement: Clinical Manifestations.",
+          "titulo_pt": "Suplemento de resumos: manifestações clínicas (protocolo de ensaio piloto com TIMP® na doença com corpos de Lewy)",
+          "autores": "Wyman-Chick et al.",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "protocolo de ensaio clínico randomizado piloto (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71967_002156",
+          "resumo": "Protocolo de um ensaio piloto randomizado de 6 semanas comparando TIMP® em grupo com relaxamento por movimentos suaves e sons da natureza sem ritmo em 30 pessoas com doença com corpos de Lewy. A hipótese é que a TIMP® melhore marcha, bradicinesia, força e comprimento do passo, com possíveis ganhos neuropsiquiátricos e cognitivos. O estudo avaliará viabilidade e aceitabilidade para planejar um ensaio multicêntrico; não há resultados no resumo."
+        }
+      ]
+    },
     {
       "data": "2026-12-17",
       "intro": "5 artigos novos: 4 do PubMed e 1 da Europe PMC (os demais registros eram repetidos, já vistos ou fora do tema). Período: 14/12 a 17/12/2026.",
