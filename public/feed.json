@@ -1,6 +1,192 @@
 {
-  "atualizado_em": "2026-12-18T11:24:02.155Z",
+  "atualizado_em": "2026-12-19T11:41:27.782Z",
   "dias": [
+    {
+      "data": "2026-12-19",
+      "intro": "12 artigos novos, todos do PubMed (a Europe PMC não trouxe nenhum registro novo e relevante). Período: 16/12 a 19/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Musicoterapia Neurológica na lesão encefálica adquirida: evidências de recuperação neuroplástica e funcional",
+          "texto": "Revisão sistemática guiada pelo PRISMA (PubMed, Web of Science e Scopus, 2015–2025) que reuniu 15 estudos, entre ensaios randomizados, pilotos e quase-experimentais, sobre técnicas validadas de Musicoterapia Neurológica (NMT) após lesão encefálica adquirida. As técnicas motoras (RAS e TIMP) melhoraram velocidade da marcha, comprimento do passo, equilíbrio e função do membro superior, enquanto MIT, MACT e MEFT melhoraram produção de fala, fluência, funções executivas, atenção e ajuste emocional. Os dados de neuroimagem sugerem mudanças cerebrais, mas vieram de poucos estudos. Para a prática, reforça a NMT como complemento estruturado da neurorreabilitação, e os autores pedem protocolos padronizados.",
+          "artigo_id": "10-1016-j-ctim-2026-103523",
+          "estudo": "revisão sistemática"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Música de alta resolução e função cognitiva em idosos institucionalizados",
+          "estudo": "ensaio randomizado",
+          "texto": "Ensaio randomizado com 96 idosos (média de 80 anos) de uma instituição de longa permanência na China, divididos em música de alta resolução, música em qualidade de CD ou controle, com escuta de 30 minutos por dia, 5 dias por semana, por 12 semanas. O grupo controle teve queda significativa no MoCA, enquanto os dois grupos com música se mantiveram estáveis; só o grupo de alta resolução ficou acima do controle ao final, com ganhos em atenção e orientação. Os sintomas depressivos pioraram no controle e ficaram estáveis com música, mas sem diferença entre grupos no fim. Sugere que a escuta musical diária e estruturada pode ajudar a manter a cognição em idosos institucionalizados (resumo de congresso).",
+          "artigo_id": "10-1002-alz71968-000884"
+        },
+        {
+          "ordem": 3,
+          "titulo": "Intervenção musical afrocentrada para idosos com comprometimento cognitivo leve na Nigéria",
+          "estudo": "ensaio piloto randomizado",
+          "texto": "Ensaio piloto randomizado com 60 idosos com comprometimento cognitivo leve, em quatro locais da Nigéria, comparando 9 sessões semanais de 60 minutos em grupo (movimento rítmico, canto de músicas culturalmente familiares e interação social) com lista de espera. O recrutamento e a retenção passaram de 85%, e houve reduções significativas de sintomas depressivos (GDS) e de ansiedade (HADS-A), além de menor sobrecarga relatada pelos cuidadores. Os participantes descreveram as sessões como \"curadoras\" e \"alegres\". Importa por mostrar que intervenções musicais culturalmente enraizadas são viáveis e aceitas em contextos de poucos recursos (resumo de congresso).",
+          "artigo_id": "10-1002-alz71968-002008"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1002-alz71968-000884",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (música de alta resolução e cognição em idosos institucionalizados — ensaio randomizado)",
+          "autores": "Lin et al.",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_000884",
+          "resumo": "Noventa e seis idosos de uma instituição de longa permanência foram randomizados para música de alta resolução, música em qualidade de CD ou controle, 30 minutos por dia, 5 dias por semana, por 12 semanas. O controle teve queda no MoCA, enquanto os grupos com música ficaram estáveis, e o grupo de alta resolução teve MoCA maior que o controle e melhora em atenção e orientação. Não houve mudança nas atividades de vida diária, e a diferença em sintomas depressivos entre grupos não foi significativa no final."
+        },
+        {
+          "id": "10-1002-alz71968-002008",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (intervenção musical afrocentrada no comprometimento cognitivo leve na Nigéria — ensaio piloto randomizado)",
+          "autores": "Otegbayo",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado piloto (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_002008",
+          "resumo": "Sessenta idosos com comprometimento cognitivo leve foram randomizados para 9 semanas de sessões em grupo com movimento rítmico e canto de músicas culturalmente familiares, ou lista de espera. A viabilidade foi alta (recrutamento e retenção acima de 85%), com reduções significativas de depressão e ansiedade e menor sobrecarga dos cuidadores. Os autores defendem ensaios maiores e a inclusão da musicoterapia em políticas de prevenção da demência na África."
+        },
+        {
+          "id": "10-1002-alz71969-001482",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Drug Development.",
+          "titulo_pt": "Suplemento de resumos: desenvolvimento de medicamentos (Modelo de Música Estruturada com loops acústicos para comprometimento cognitivo leve na Índia)",
+          "autores": "Aasem",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "estudo piloto caso-controle (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71969_001482",
+          "resumo": "Estudo piloto com 50 pessoas com comprometimento cognitivo leve e 50 controles saudáveis que receberam, por 12 semanas em casa e com participação do cuidador, loops acústicos de frequências específicas por aplicativo ou kit. Segundo os autores, 78% dos participantes com CCL melhoraram no MMSE e no MoCA, e os indicadores de depressão e ansiedade caíram 42%. O resumo apresenta os resultados em porcentagens, sem detalhar a análise estatística, e os autores pedem ensaios clínicos maiores."
+        },
+        {
+          "id": "10-1002-alz71968-002550",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (musicoterapia e arteterapia em enfermaria de demência em Singapura)",
+          "autores": "Lim et al.",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "estudo piloto pré-pós com métodos mistos (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_002550",
+          "resumo": "Vinte díades paciente-cuidador de uma enfermaria hospitalar de demência receberam de 2 a 4 sessões individualizadas de musicoterapia (10) ou arteterapia (10) em duas semanas. Não houve mudança significativa na cognição, mas a maioria dos pacientes melhorou ou estabilizou comportamento e qualidade de vida, segundo cuidadores e equipe. As entrevistas apontaram mais engajamento, autonomia e vínculo, embora os efeitos tenham sido de curta duração."
+        },
+        {
+          "id": "10-1002-alz71968-001843",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (aplicativo CoMPoSER de música calmante personalizada para o sono na demência)",
+          "autores": "Petrovsky et al.",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "estudo de viabilidade e usabilidade (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_001843",
+          "resumo": "Dez díades de pessoas com demência e seus cuidadores usaram por sete dias um aplicativo que personaliza músicas para o sono (60–80 bpm, sem letra). A usabilidade e a viabilidade foram bem avaliadas por todas as díades, e a adequação por 80% delas. O retorno dos usuários orientou ajustes no aplicativo, e a eficácia sobre o sono ainda será testada."
+        },
+        {
+          "id": "10-1002-alz71968-008973",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (projeto MANDDOLIN — condições musicais para pessoas com demência e cuidadores)",
+          "autores": "Jiang et al.",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "estudo piloto remoto (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_008973",
+          "resumo": "Quinze díades de pessoas com diferentes síndromes demenciais e seus cuidadores participaram de quatro sessões remotas comparando música favorita versus música familiar da época da \"reminiscência\" e música energética versus calma, com medidas fisiológicas, vídeo e questionários. Os resultados preliminares mostram perfis fisiológicos e comportamentais diferentes entre pacientes e cuidadores, e o efeito variou conforme a condição musical. Os autores concluem que a intervenção ideal deve considerar o tipo de demência e a dinâmica da díade."
+        },
+        {
+          "id": "10-1002-alz71968-006687",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (monitoramento fisiológico em tempo real durante intervenções musicais na demência)",
+          "autores": "Ray et al.",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "estudo piloto de caso único com sensores vestíveis (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_006687",
+          "resumo": "Os autores criaram um sistema para registrar em tempo real a variabilidade da frequência cardíaca e a atividade eletrodérmica durante sessões com música e o testaram em uma pessoa com demência, ao longo de 4 sessões. A música modulou a função autonômica de forma compatível com regulação do alerta, e não com estresse, com respostas mais estáveis pela manhã e dependentes da preferência musical. Propõem o monitoramento contínuo para personalizar horário, ritmo e escolha das músicas."
+        },
+        {
+          "id": "10-1002-alz71968-005052",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (lembranças de cuidadores sobre uma intervenção musical domiciliar cinco anos depois)",
+          "autores": "Wei et al.",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "estudo qualitativo de seguimento (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_005052",
+          "resumo": "Onze cuidadores familiares que participaram de um programa musical domiciliar personalizado na Suécia foram entrevistados cinco anos depois. Eles lembravam do programa de forma fragmentada, mas relataram benefícios emocionais e relacionais duradouros, usando a música tanto para se conectar com a pessoa com demência quanto para preservar seu próprio espaço. A tecnologia facilitou o acesso para alguns e foi um peso para outros."
+        },
+        {
+          "id": "10-1002-alz71968-003673",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (terapia biográfico-narrativa Cope PPA com elementos de música e arte na afasia progressiva primária — ensaio randomizado)",
+          "autores": "Gauch et al.",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado com grupo de espera (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_003673",
+          "resumo": "A terapia Cope PPA combina narrativa biográfica com elementos de musicoterapia e arteterapia em 5 sessões individuais e 7 em grupo; 17 pessoas com afasia progressiva primária completaram o estudo. Não houve melhora significativa da qualidade de vida (SAQOL-39g), mas o humor melhorou do início ao fim de várias sessões. As análises ainda estão em andamento."
+        },
+        {
+          "id": "10-1002-alz71968-002883",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (escuta dialogada de discos de 78 rpm com uma idosa com demência)",
+          "autores": "Masuda",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "estudo de caso único exploratório (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_002883",
+          "resumo": "Cinco encontros semanais de escuta de discos de gramofone de 78 rpm, intercalados com conversa, foram realizados com uma mulher de 90 anos com demência (MMSE 10) e analisados quanto ao léxico. Ela manteve participação na conversa, fez avaliações imediatas, expressou escolhas e recusas, trouxe lembranças pessoais e momentos de humor. A autora propõe a escuta de mídias historicamente familiares como forma de favorecer voz e interação."
+        },
+        {
+          "id": "10-1002-alz71968-010632",
+          "data": "2026-12-19",
+          "tema": "Demência e envelhecimento",
+          "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+          "titulo_pt": "Suplemento de resumos: cuidado na demência e fatores psicossociais (intensidade e tipo de estimulação cognitiva, com e sem musicoterapia, no comprometimento cognitivo leve)",
+          "autores": "Croce et al.",
+          "revista": "Alzheimer's & Dementia",
+          "ano": "2026",
+          "tipo_estudo": "estudo comparativo não randomizado (resumo de congresso)",
+          "link": "https://doi.org/10.1002/alz71968_010632",
+          "resumo": "Vinte e quatro pacientes com CCL na Argentina fizeram estimulação cognitiva de 2 horas semanais ou um programa de 6 horas semanais que somava terapia ocupacional e musicoterapia, com reavaliação após no mínimo seis meses. Os dois grupos ficaram estáveis em humor e cognição global; só o grupo de 2 horas melhorou a funcionalidade, enquanto o de 6 horas teve declínio funcional. O efeito específico da musicoterapia não foi analisado separadamente."
+        },
+        {
+          "id": "10-1016-j-ctim-2026-103523",
+          "data": "2026-12-19",
+          "tema": "Neurologia e reabilitação",
+          "titulo": "Neurologic Music Therapy in Acquired Brain Injury: Evidence for Neuroplastic and Functional Recovery.",
+          "titulo_pt": "Musicoterapia Neurológica na lesão encefálica adquirida: evidências de recuperação neuroplástica e funcional.",
+          "autores": "Impellizzeri et al.",
+          "revista": "Complementary Therapies in Medicine",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática",
+          "link": "https://doi.org/10.1016/j.ctim.2026.103523",
+          "resumo": "Revisão sistemática de 15 estudos (2015–2025) sobre técnicas de Musicoterapia Neurológica após lesão encefálica adquirida. RAS e TIMP melhoraram marcha, equilíbrio e membro superior, e MIT, MACT e MEFT melhoraram fala, fluência, funções executivas, atenção e ajuste emocional. Os autores recomendam protocolos padronizados e mais estudos com neuroimagem."
+        }
+      ]
+    },
     {
       "data": "2026-12-18",
       "intro": "2 artigos novos, ambos do PubMed (os registros da Europe PMC eram repetidos, já vistos ou fora do tema). Período: 15/12 a 18/12/2026.",
