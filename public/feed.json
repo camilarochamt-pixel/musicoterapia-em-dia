@@ -1,6 +1,35 @@
 {
-  "atualizado_em": "2026-12-21T11:10:18.344Z",
+  "atualizado_em": "2026-12-22T11:23:10.263Z",
   "dias": [
+    {
+      "data": "2026-12-22",
+      "intro": "1 artigo novo, do PubMed (a Europe PMC não trouxe nenhum registro). Período: 19/12 a 22/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Música como ferramenta não farmacológica de otimização na angiotomografia coronariana: impacto no sucesso do procedimento e no fluxo de trabalho",
+          "texto": "Estudo retrospectivo com 137 pacientes agendados para angiotomografia coronariana eletiva, exame que exige frequência cardíaca abaixo de 65 bpm para ter boa qualidade; 69 receberam uma intervenção com música antes do procedimento e 68 fizeram o repouso padrão. No grupo com música, a frequência cardíaca durante o exame foi menor (mediana de 59,25 contra 63,0 bpm) e os cancelamentos por taquicardia persistente foram menos frequentes (8,8% contra 26,5%). Os exames não diagnósticos por artefatos de respiração ou movimento foram semelhantes nos dois grupos. Para a prática, sugere que a música pode ser um complemento simples no preparo para exames, mas o desenho retrospectivo mostra associação, não prova de causa e efeito, e o resumo não menciona a participação de musicoterapeuta.",
+          "artigo_id": "10-1016-j-clinimag-2026-111022",
+          "estudo": "estudo retrospectivo com grupo controle"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1016-j-clinimag-2026-111022",
+          "data": "2026-12-22",
+          "tema": "Outros (cardiologia e exames de imagem)",
+          "titulo": "Music as a non-pharmacological optimization tool in coronary CT angiography: its impact on procedural success and workflow",
+          "titulo_pt": "Música como ferramenta não farmacológica de otimização na angiotomografia coronariana: impacto no sucesso do procedimento e no fluxo de trabalho",
+          "autores": "Naldemir et al.",
+          "revista": "Clinical Imaging",
+          "ano": "2026",
+          "tipo_estudo": "estudo retrospectivo com grupo controle",
+          "link": "https://doi.org/10.1016/j.clinimag.2026.111022",
+          "resumo": "Foram comparados 69 pacientes que receberam intervenção com música antes da angiotomografia coronariana e 68 que fizeram o repouso padrão. A redução da frequência cardíaca foi maior com música (mediana de 7,88 contra 3,0 bpm; p = 0,003) e houve menos cancelamentos por taquicardia persistente (8,8% contra 26,5%; p = 0,007). A proporção de exames não diagnósticos por artefatos de respiração ou movimento não diferiu entre os grupos (p = 0,764)."
+        }
+      ]
+    },
     {
       "data": "2026-12-21",
       "intro": "Nenhum artigo novo hoje: o PubMed e a Europe PMC não trouxeram publicações novas e relevantes sobre musicoterapia no período de 18/12 a 21/12/2026.",
