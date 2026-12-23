@@ -1,6 +1,35 @@
 {
-  "atualizado_em": "2026-12-22T11:23:10.263Z",
+  "atualizado_em": "2026-12-23T11:46:03.438Z",
   "dias": [
+    {
+      "data": "2026-12-23",
+      "intro": "1 artigo novo, do PubMed (a Europe PMC trouxe 1 registro, descartado por não tratar de musicoterapia). Período: 20/12 a 23/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Mudanças nas características do pulso de volume sanguíneo cerebral medidas por fNIRS em musicoterapeuta durante a musicoterapia criativa em neonatologia",
+          "texto": "Os autores analisaram sinais de espectroscopia funcional no infravermelho próximo (fNIRS), captados em musicoterapeuta e nos pais durante sessões de musicoterapia criativa em uma unidade neonatal, como parte de um estudo de hyperscanning (registro simultâneo de mais de uma pessoa) ainda em andamento. Foi possível extrair o pulso de volume sanguíneo e sua amplitude de todos os registros com qualidade suficiente, e a amplitude mudou em musicoterapeuta durante a terapia, provavelmente por causa do canto (humming, cantarolar de boca fechada). Para a prática, o interesse é indireto: o trabalho mostra um caminho para estudar o que acontece no corpo de quem conduz a sessão. É um estudo metodológico, que não avalia benefícios clínicos para os bebês, e o resumo não informa o número de participantes.",
+          "artigo_id": "10-1007-978-3-032-42648-2-22",
+          "estudo": "estudo metodológico (análise de sinais de fNIRS)"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1007-978-3-032-42648-2-22",
+          "data": "2026-12-23",
+          "tema": "Neonatal e pediatria",
+          "titulo": "Changes in Cerebral Blood Volume Pulse Characteristics Measured by fNIRS in a Music Therapist During Creative Music Therapy in Neonatology",
+          "titulo_pt": "Mudanças nas características do pulso de volume sanguíneo cerebral medidas por fNIRS em musicoterapeuta durante a musicoterapia criativa em neonatologia",
+          "autores": "Lackinger et al.",
+          "revista": "Advances in Experimental Medicine and Biology",
+          "ano": "2027",
+          "tipo_estudo": "estudo metodológico (análise de sinais de fNIRS)",
+          "link": "https://doi.org/10.1007/978-3-032-42648-2_22",
+          "resumo": "Foram analisados dados de fNIRS de musicoterapeuta e dos pais, obtidos em um estudo em andamento sobre musicoterapia criativa em uma unidade neonatal. O pulso de volume sanguíneo e sua amplitude puderam ser extraídos de todos os dados com qualidade suficiente, e a análise de tempo-frequência mostrou mudanças na amplitude em musicoterapeuta durante a terapia. Os autores atribuem essas mudanças provavelmente ao canto (humming) e propõem as duas medidas como parâmetros para futuros estudos com fNIRS."
+        }
+      ]
+    },
     {
       "data": "2026-12-22",
       "intro": "1 artigo novo, do PubMed (a Europe PMC não trouxe nenhum registro). Período: 19/12 a 22/12/2026.",
