@@ -1,6 +1,35 @@
 {
-  "atualizado_em": "2026-12-24T11:11:00.214Z",
+  "atualizado_em": "2026-12-25T13:05:17.463Z",
   "dias": [
+    {
+      "data": "2026-12-25",
+      "intro": "1 artigo novo, do PubMed (a Europe PMC trouxe 3 registros, nenhum deles novo e relevante). Período: 22/12 a 25/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Efeitos da musicoterapia dos cinco elementos da Medicina Tradicional Chinesa na depressão e na ansiedade de estudantes de enfermagem: ensaio clínico randomizado comparando três andamentos",
+          "texto": "Neste ensaio, 160 estudantes de enfermagem foram sorteados para ouvir a música dos cinco elementos em andamento lento (70 BPM), médio (84 BPM) ou rápido (100 BPM), 15 minutos por dia durante 2 semanas, ou para um grupo controle sem intervenção. Os três andamentos reduziram os sintomas depressivos mais do que o controle; na ansiedade, só o médio e o rápido superaram o controle. Não houve diferença significativa entre os três andamentos, e os próprios autores dizem que o estudo não permite recomendar um deles como preferencial. Para a prática, o resultado sugere que o andamento lento não é necessariamente a melhor escolha para aliviar ansiedade, mas pede cautela: o controle não recebeu nenhuma intervenção, o acompanhamento foi curto e a análise incluiu só os 153 participantes que concluíram o estudo.",
+          "artigo_id": "10-1016-j-ctim-2026-103529",
+          "estudo": "ensaio clínico randomizado"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1016-j-ctim-2026-103529",
+          "data": "2026-12-25",
+          "tema": "Saúde mental",
+          "titulo": "Effects of Traditional Chinese Medicine Five-Element Music Therapy on Nursing Students' Depression and Anxiety: A Randomized Controlled Trial Comparing Three Tempos",
+          "titulo_pt": "Efeitos da musicoterapia dos cinco elementos da Medicina Tradicional Chinesa na depressão e na ansiedade de estudantes de enfermagem: ensaio clínico randomizado comparando três andamentos",
+          "autores": "Xu et al.",
+          "revista": "Complementary Therapies in Medicine",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1016/j.ctim.2026.103529",
+          "resumo": "Ensaio com 160 estudantes em quatro grupos de 40 (andamento lento, médio, rápido e controle sem intervenção), avaliados com escalas de autorrelato de depressão (SDS) e ansiedade (SAS) antes e depois de 2 semanas. Os três grupos com música melhoraram nas duas escalas, e o controle não mudou. Na comparação com o controle, a melhora da depressão foi maior nos três andamentos e a da ansiedade só no médio e no rápido, sem diferença significativa entre os andamentos."
+        }
+      ]
+    },
     {
       "data": "2026-12-24",
       "intro": "Nenhum artigo novo hoje: o PubMed e a Europe PMC não trouxeram publicações novas e relevantes sobre musicoterapia no período de 21/12 a 24/12/2026.",
