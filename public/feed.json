@@ -1,6 +1,55 @@
 {
-  "atualizado_em": "2026-12-25T13:05:17.463Z",
+  "atualizado_em": "2026-12-28T14:24:00.740Z",
   "dias": [
+    {
+      "data": "2026-12-28",
+      "intro": "2 artigos novos: 1 só do PubMed e 1 presente no PubMed e na Europe PMC. Período: 25/12 a 28/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "A eficácia da arteterapia na depressão na doença de Parkinson",
+          "texto": "Este ensaio randomizado acompanhou dois grupos de 30 pessoas com doença de Parkinson: um recebeu, além dos medicamentos, ciclos de arteterapia (expressão visual e gráfica e musicoterapia) a cada três meses durante um ano, e o outro seguiu só com os medicamentos. No grupo que fez as oficinas, os escores de depressão (Inventário de Beck II) foram mais altos antes da terapia e mais baixos ao fim do ciclo; no controle, a depressão aumentou de forma estatisticamente significativa ao longo das três medições. Para a prática, o estudo apoia o uso das artes, incluindo a música, como complemento ao tratamento medicamentoso da depressão no Parkinson. É preciso cautela: a musicoterapia foi combinada com artes visuais, então não dá para saber quanto do efeito se deve a ela, a amostra é pequena e o abstract não traz os valores nem uma comparação estatística direta entre os grupos.",
+          "artigo_id": "10-24869-psyd-2026-284",
+          "estudo": "ensaio clínico randomizado"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Revisão de escopo sobre saúde vocal, formação e práticas de cuidado com a voz para musicoterapeutas",
+          "texto": "A revisão mapeou o que já foi publicado sobre saúde vocal, uso ocupacional da voz e educação vocal de musicoterapeutas e estudantes de musicoterapia, com busca em cinco bases de dados. De 284 registros, só cinco estudos atenderam aos critérios; eles descrevem uso prolongado da voz, alta carga vocal e ambientes acústicos difíceis, com relatos de fadiga vocal, rouquidão e perda temporária da voz. A formação em saúde vocal apareceu como variável e muitas vezes pouco adaptada às exigências da clínica. Para a prática, o recado é tratar a própria voz como instrumento de trabalho sujeito a risco ocupacional, lembrando que a base de evidências é pequena e que os autores não fizeram avaliação formal da qualidade dos estudos.",
+          "artigo_id": "10-1016-j-jvoice-2026-11-019",
+          "estudo": "revisão de escopo"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-24869-psyd-2026-284",
+          "data": "2026-12-28",
+          "tema": "Neurologia/reabilitação",
+          "titulo": "The effectiveness of art therapy on depression in Parkinson's disease",
+          "titulo_pt": "A eficácia da arteterapia na depressão na doença de Parkinson",
+          "autores": "Telarović et al.",
+          "revista": "Psychiatria Danubina",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.24869/psyd.2026.284",
+          "resumo": "Dois grupos de 30 pacientes com Parkinson foram comparados: medicamentos mais ciclos de arteterapia (expressão visual e gráfica e musicoterapia) por um ano, ou só medicamentos. O grupo de arteterapia mostrou tendência de melhora do humor ao longo do tempo, enquanto no controle caiu a proporção de pessoas com humor normal e os níveis de depressão aumentaram. Os autores concluem que a arteterapia é um complemento valioso aos outros tratamentos."
+        },
+        {
+          "id": "10-1016-j-jvoice-2026-11-019",
+          "data": "2026-12-28",
+          "tema": "Outros",
+          "titulo": "A Scoping Review of Vocal Health, Education, and Care Practices for Music Therapists",
+          "titulo_pt": "Revisão de escopo sobre saúde vocal, formação e práticas de cuidado com a voz para musicoterapeutas",
+          "autores": "Burns et al.",
+          "revista": "Journal of Voice",
+          "ano": "2026",
+          "tipo_estudo": "revisão de escopo",
+          "link": "https://doi.org/10.1016/j.jvoice.2026.11.019",
+          "resumo": "Revisão com metodologia do Joanna Briggs Institute que incluiu cinco estudos sobre a voz de musicoterapeutas e estudantes da área. Os achados foram organizados em quatro temas: risco ocupacional, demandas específicas do trabalho e do ambiente, lacunas na formação e estratégias de cuidado vocal. Os autores pedem mais atenção ao tema na formação e na prática, além de pesquisas com amostras maiores e medidas objetivas da função vocal."
+        }
+      ]
+    },
     {
       "data": "2026-12-25",
       "intro": "1 artigo novo, do PubMed (a Europe PMC trouxe 3 registros, nenhum deles novo e relevante). Período: 22/12 a 25/12/2026.",
