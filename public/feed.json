@@ -1,6 +1,114 @@
 {
-  "atualizado_em": "2026-12-28T14:24:00.740Z",
+  "atualizado_em": "2026-12-29T11:47:47.021Z",
   "dias": [
+    {
+      "data": "2026-12-29",
+      "intro": "6 artigos novos, todos do PubMed; a Europe PMC não trouxe nenhum artigo inédito. Período: 26/12 a 29/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Efeitos de diferentes intervenções musicais na ansiedade de estudantes universitários: revisão sistemática e meta-análise em rede",
+          "texto": "A revisão reuniu 20 ensaios clínicos randomizados, com 1.741 universitários, e comparou entre si diferentes tipos de intervenção musical por meta-análise em rede. Em relação a nenhuma intervenção, reduziram mais a ansiedade a medicina musical com realidade virtual (SMD = -2,86), a musicoterapia mista (SMD = -2,22), a musicoterapia ativa (SMD = -1,74), a intervenção musical combinada (SMD = -1,15) e a escuta de playlists (SMD = -0,53); a musicoterapia receptiva não diferiu significativamente de nenhuma intervenção. Para a prática, os resultados sugerem que o formato da intervenção pode fazer diferença, com as modalidades mista e ativa entre as mais bem posicionadas. Os autores pedem confirmação desse ranking, por causa do risco de viés dos estudos, da pouca evidência para algumas modalidades e da escassez de comparações diretas.",
+          "artigo_id": "10-3389-fpubh-2026-2041877",
+          "estudo": "revisão sistemática e meta-análise em rede"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Percepções de pacientes oncológicos sobre a musicoterapia: revisão sistemática qualitativa e síntese temática",
+          "texto": "A revisão sintetizou 16 estudos qualitativos (18 publicações) sobre como pacientes com câncer percebem a musicoterapia conduzida por profissionais. Foram construídos sete temas analíticos: a confiança e a sensação de segurança podem ter facilitado o processo terapêutico, e a música se destacou por evocar emoções, ativar memórias autobiográficas e permitir interação e experiências prazerosas. Os pacientes descreveram a musicoterapia como um contraste valioso com o cuidado centrado na doença. Para a prática, o estudo chama atenção para o vínculo e o contexto, e não só para a técnica; por ser uma síntese qualitativa, os mecanismos propostos são interpretações plausíveis, e não efeitos medidos.",
+          "artigo_id": "10-3389-fpsyg-2026-2037558",
+          "estudo": "revisão sistemática qualitativa"
+        },
+        {
+          "ordem": 3,
+          "titulo": "Eficácia da musicoterapia em pacientes com transtornos de ansiedade: revisão narrativa dos efeitos clínicos e possíveis mecanismos",
+          "texto": "Com busca em cinco bases de dados, os autores incluíram 56 ensaios clínicos randomizados ou estudos relacionados sobre música e transtornos de ansiedade. Tanto a musicoterapia ativa quanto a medicina musical passiva reduziram os sintomas, com melhora descrita como moderada quando a música complementa o tratamento convencional. As intervenções também foram associadas a maior variabilidade da frequência cardíaca, modulação do eixo do estresse (HPA) e mudanças na conectividade cerebral e em citocinas. Para a prática, o artigo apoia a música como complemento ao tratamento, mas a síntese é narrativa, a relação causal com esses mecanismos não está estabelecida e faltam ensaios padronizados com seguimento longo.",
+          "artigo_id": "10-3389-fpsyg-2026-2035608",
+          "estudo": "revisão narrativa com busca sistemática"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-3389-fpubh-2026-2041877",
+          "data": "2026-12-29",
+          "tema": "Saúde mental",
+          "titulo": "Effects of different music interventions on anxiety among university students: a systematic review and network meta-analysis",
+          "titulo_pt": "Efeitos de diferentes intervenções musicais na ansiedade de estudantes universitários: revisão sistemática e meta-análise em rede",
+          "autores": "Wang et al.",
+          "revista": "Frontiers in Public Health",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática e meta-análise em rede",
+          "link": "https://doi.org/10.3389/fpubh.2026.2041877",
+          "resumo": "Vinte ensaios randomizados com 1.741 universitários foram comparados em uma rede de nove tipos de condição. Cinco modalidades reduziram a ansiedade mais do que nenhuma intervenção, com a medicina musical em realidade virtual, a musicoterapia mista e a ativa entre as mais bem posicionadas; a musicoterapia receptiva não mostrou diferença significativa. O ranking ainda precisa de confirmação."
+        },
+        {
+          "id": "10-3389-fpsyg-2026-2035608",
+          "data": "2026-12-29",
+          "tema": "Saúde mental",
+          "titulo": "The efficacy of music therapy on patients with anxiety disorders: a narrative review of clinical effects and putative mechanisms",
+          "titulo_pt": "Eficácia da musicoterapia em pacientes com transtornos de ansiedade: revisão narrativa dos efeitos clínicos e possíveis mecanismos",
+          "autores": "Ma et al.",
+          "revista": "Frontiers in Psychology",
+          "ano": "2026",
+          "tipo_estudo": "revisão narrativa com busca sistemática",
+          "link": "https://doi.org/10.3389/fpsyg.2026.2035608",
+          "resumo": "A revisão incluiu 56 ensaios randomizados ou estudos relacionados. Musicoterapia ativa e medicina musical passiva reduziram sintomas de ansiedade, e as intervenções foram associadas a mudanças autonômicas, hormonais, imunológicas e de conectividade cerebral. Os autores ressaltam que a mediação causal ainda não foi demonstrada de forma definitiva."
+        },
+        {
+          "id": "10-3389-fpsyg-2026-2037558",
+          "data": "2026-12-29",
+          "tema": "Dor e cuidados paliativos",
+          "titulo": "Exploring oncology patients' perceptions of music therapy: qualitative systematic review and thematic synthesis",
+          "titulo_pt": "Percepções de pacientes oncológicos sobre a musicoterapia: revisão sistemática qualitativa e síntese temática",
+          "autores": "Grīna et al.",
+          "revista": "Frontiers in Psychology",
+          "ano": "2026",
+          "tipo_estudo": "revisão sistemática qualitativa",
+          "link": "https://doi.org/10.3389/fpsyg.2026.2037558",
+          "resumo": "De 319 registros, foram incluídas 18 publicações referentes a 16 estudos com pacientes em cuidado oncológico. A síntese gerou sete temas e propôs mecanismos como expressão emocional, redirecionamento da atenção, sintonia, autonomia e construção de sentido. Os pacientes perceberam a musicoterapia como apoio às suas necessidades físicas, emocionais, psicológicas, relacionais e existenciais."
+        },
+        {
+          "id": "10-3389-fresc-2026-1998910",
+          "data": "2026-12-29",
+          "tema": "Neurologia/reabilitação",
+          "titulo": "Music-based interventions for motor rehabilitation in atypical parkinsonian disorders: preliminary evidence, candidate mechanisms, and research priorities",
+          "titulo_pt": "Intervenções baseadas em música para a reabilitação motora em parkinsonismos atípicos: evidências preliminares, possíveis mecanismos e prioridades de pesquisa",
+          "autores": "Kang et al.",
+          "revista": "Frontiers in Rehabilitation Sciences",
+          "ano": "2026",
+          "tipo_estudo": "minirrevisão",
+          "link": "https://doi.org/10.3389/fresc.2026.1998910",
+          "resumo": "A minirrevisão aborda paralisia supranuclear progressiva, síndrome corticobasal, atrofia de múltiplos sistemas e demência com corpos de Lewy. As evidências ainda são escassas, mas estudos iniciais de estimulação auditiva rítmica para a marcha e de treino musical dos membros superiores indicam viabilidade e resposta motora preliminar. Os autores propõem três possíveis mecanismos e pedem estudos que avaliem retenção e transferência funcional dos ganhos."
+        },
+        {
+          "id": "10-3389-fcvm-2026-2025626",
+          "data": "2026-12-29",
+          "tema": "Outros",
+          "titulo": "The MUSIC-Rx framework: evidence-informed music prescriptions for cardiovascular care",
+          "titulo_pt": "O modelo MUSIC-Rx: prescrições musicais informadas por evidências para o cuidado cardiovascular",
+          "autores": "Mitrovic et al.",
+          "revista": "Frontiers in Cardiovascular Medicine",
+          "ano": "2026",
+          "tipo_estudo": "revisão narrativa estruturada",
+          "link": "https://doi.org/10.3389/fcvm.2026.2025626",
+          "resumo": "O artigo propõe um modelo de seis domínios para prescrever, monitorar e relatar a escuta musical como complemento no cuidado cardiovascular. A evidência mais consistente é de redução de curto prazo da ansiedade, da dor percebida e de algumas medidas fisiológicas em procedimentos e no perioperatório; os efeitos sobre controle sustentado da pressão, hospitalização e mortalidade seguem incertos. Os parâmetros acústicos e de dose sugeridos pelos autores ainda precisam de validação."
+        },
+        {
+          "id": "10-3389-fpsyg-2026-1949184",
+          "data": "2026-12-29",
+          "tema": "Outros",
+          "titulo": "The mechanisms and clinical applications of music-based interventions",
+          "titulo_pt": "Mecanismos e aplicações clínicas das intervenções baseadas em música",
+          "autores": "Li et al.",
+          "revista": "Frontiers in Psychology",
+          "ano": "2026",
+          "tipo_estudo": "revisão narrativa",
+          "link": "https://doi.org/10.3389/fpsyg.2026.1949184",
+          "resumo": "A revisão percorre a história das intervenções musicais no Ocidente e na China, com ênfase na teoria dos cinco tons da medicina tradicional chinesa, e resume mecanismos neurobiológicos como sincronização rítmica, regulação neuroendócrina e modulação autonômica. Também aborda aplicações em transtornos psiquiátricos e condições médicas. Os autores concluem que essas intervenções são um complemento seguro e promissor."
+        }
+      ]
+    },
     {
       "data": "2026-12-28",
       "intro": "2 artigos novos: 1 só do PubMed e 1 presente no PubMed e na Europe PMC. Período: 25/12 a 28/12/2026.",
