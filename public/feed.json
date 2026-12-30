@@ -1,6 +1,55 @@
 {
-  "atualizado_em": "2026-12-29T11:47:47.021Z",
+  "atualizado_em": "2026-12-30T17:27:30.678Z",
   "dias": [
+    {
+      "data": "2026-12-30",
+      "intro": "2 artigos novos, ambos do PubMed (um deles também apareceu na Europe PMC). Período: 27/12 a 30/12/2026.",
+      "destaques": [
+        {
+          "ordem": 1,
+          "titulo": "Ritmoterapia para sofrimento pré-natal, apego pré-natal e aprendizagem fetal: ensaio clínico randomizado de três braços",
+          "texto": "O ensaio distribuiu 120 gestantes de primeira gravidez, com 24 a 27 semanas, em três grupos: ritmos repetidos (ostinatos) no metalofone, canto materno ou controle; as intervenções ocorreram duas vezes por semana, durante dez semanas. Entre as 90 participantes que concluíram o estudo, os dois grupos de intervenção tiveram menos sofrimento pré-natal e mais apego pré-natal do que o controle; o apego foi maior no grupo de canto, e o sofrimento não diferiu entre as duas intervenções. As mães também perceberam movimentos fetais com mais frequência no canto do que no metalofone. Para a prática, os resultados sugerem que propostas simples, feitas em casa, podem apoiar o vínculo na gestação, mas pedem cautela: um quarto das participantes não entrou na análise, a realização em casa não foi verificada de forma independente e o canto reúne voz materna, melodia e letra, o que impede separar o efeito de cada elemento.",
+          "artigo_id": "10-1016-j-infbeh-2026-102293",
+          "estudo": "ensaio clínico randomizado"
+        },
+        {
+          "ordem": 2,
+          "titulo": "Musicoterapia dos cinco tons (cinco elementos) na medicina tradicional chinesa e sintomas de ansiedade em adultos: perspectivas psicológicas e limitações das evidências",
+          "texto": "A revisão buscou em três bases de dados estudos em inglês sobre a musicoterapia dos cinco elementos, que associa os tons pentatônicos a órgãos e emoções, para ansiedade em adultos. Os escores de ansiedade foram menores do que nos controles, mas as estimativas variam de nulas a implausivelmente grandes, com baixa certeza; nos poucos ensaios comparativos, a vantagem sobre a música ocidental foi pequena e imprecisa. Só um ensaio pequeno e inconclusivo testou se combinar o tom com o padrão diagnóstico do paciente faz diferença. Para a prática, o autor sugere entender a técnica como uma forma de escuta musical culturalmente situada, sem prova de que a correspondência entre tons e órgãos acrescente benefício.",
+          "artigo_id": "10-3389-fpsyg-2026-2062472",
+          "estudo": "revisão"
+        }
+      ],
+      "notas": [],
+      "artigos": [
+        {
+          "id": "10-1016-j-infbeh-2026-102293",
+          "data": "2026-12-30",
+          "tema": "Obstetrícia e saúde da mulher",
+          "titulo": "Rhythmotherapy for prenatal distress, prenatal attachment and fetal learning: A three-arm randomized controlled trial",
+          "titulo_pt": "Ritmoterapia para sofrimento pré-natal, apego pré-natal e aprendizagem fetal: ensaio clínico randomizado de três braços",
+          "autores": "Yıldırım Bayraktar et al.",
+          "revista": "Infant Behavior & Development",
+          "ano": "2026",
+          "tipo_estudo": "ensaio clínico randomizado",
+          "link": "https://doi.org/10.1016/j.infbeh.2026.102293",
+          "resumo": "Foram randomizadas 120 gestantes para metalofone, canto materno ou controle, e 90 concluíram o estudo. Os dois grupos de intervenção terminaram com menos sofrimento e mais apego pré-natal do que o controle, com o maior apego no grupo de canto. Os padrões de movimento fetal, percebidos pelas mães, foram compatíveis com exposição auditiva repetida e possível habituação."
+        },
+        {
+          "id": "10-3389-fpsyg-2026-2062472",
+          "data": "2026-12-30",
+          "tema": "Saúde mental",
+          "titulo": "Five-tone (five-element) music therapy in Traditional Chinese Medicine and anxiety symptoms in adults: psychological perspectives and evidence limitations",
+          "titulo_pt": "Musicoterapia dos cinco tons (cinco elementos) na medicina tradicional chinesa e sintomas de ansiedade em adultos: perspectivas psicológicas e limitações das evidências",
+          "autores": "Deng",
+          "revista": "Frontiers in Psychology",
+          "ano": "2026",
+          "tipo_estudo": "revisão",
+          "link": "https://doi.org/10.3389/fpsyg.2026.2062472",
+          "resumo": "A revisão discute se os benefícios relatados dependem da correspondência entre tons, órgãos e emoções ou se podem ser explicados por efeitos psicológicos conhecidos da escuta musical, como regulação emocional e redução da ativação. As duas explicações ainda são hipóteses não testadas. Amostras pequenas, autorrelatos sem cegamento, seguimento curto e participantes quase exclusivamente chineses limitam as conclusões."
+        }
+      ]
+    },
     {
       "data": "2026-12-29",
       "intro": "6 artigos novos, todos do PubMed; a Europe PMC não trouxe nenhum artigo inédito. Período: 26/12 a 29/12/2026.",
